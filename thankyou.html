@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Successful | Foodie's Delight</title>
+
+<link rel="icon" href="favicon.jpg">
+
+
+<style>
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(255,107,53,0.12),
+    rgba(255,152,0,0.12)
+    ),
+    #fff8f0;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+
+
+/* HEADER */
+
+header{
+
+    background:linear-gradient(
+    45deg,
+    #ff6b35,
+    #ff9800
+    );
+
+    color:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.25);
+
+}
+
+
+
+header h1{
+
+    font-size:42px;
+
+}
+
+
+
+
+/* MAIN CARD */
+
+
+main{
+
+    width:90%;
+
+    max-width:750px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.2);
+
+    animation:show 0.8s ease;
+
+}
+
+
+
+
+@keyframes show{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+main h1{
+
+    color:#ff6b35;
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+main img{
+
+    width:170px;
+
+    margin:20px;
+
+    animation:bounce 1.5s infinite;
+
+}
+
+
+
+@keyframes bounce{
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+
+
+main h2{
+
+    color:#28a745;
+
+    margin:20px 0;
+
+}
+
+
+
+
+main p{
+
+    color:#555;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin:12px;
+
+}
+
+
+
+/* ORDER DETAILS BOX */
+
+
+.order-box{
+
+    background:#fff8f0;
+
+    border:2px solid #ff6b35;
+
+    padding:25px;
+
+    margin:30px auto;
+
+    border-radius:15px;
+
+    width:90%;
+
+    text-align:left;
+
+}
+
+
+
+.order-box h3{
+
+    color:#ff6b35;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    font-size:25px;
+
+}
+
+
+
+.order-box p{
+
+    background:white;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    margin:10px;
+
+    color:#333;
+
+    font-size:17px;
+
+}
+
+
+
+
+/* BUTTON */
+
+
+button{
+
+    background:#ff6b35;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 32px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+
+
+
+button:hover{
+
+    background:#e85a2a;
+
+    transform:translateY(-4px);
+
+}
+
+
+
+
+
+a{
+
+text-decoration:none;
+
+}
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    margin-top:auto;
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:22px;
+
+}
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:600px){
+
+
+header h1{
+
+font-size:30px;
+
+}
+
+
+main{
+
+padding:25px;
+
+}
+
+
+main h1{
+
+font-size:28px;
+
+}
+
+
+button{
+
+width:90%;
+
+margin:8px;
+
+}
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<h1>
+🍽️ Foodie's Delight
+</h1>
+
+<p>
+Fresh Ingredients • Delicious Taste • Fast Delivery
+</p>
+
+</header>
+
+
+
+
+
+<main>
+
+
+
+<h1>
+🎉 Thank You for Ordering!
+</h1>
+
+
+
+
+<img src="https://cdn-icons-png.flaticon.com/512/845/845646.png"
+alt="Order Success">
+
+
+
+
+
+<h2>
+✅ Your Order Has Been Placed Successfully
+</h2>
+
+
+
+
+
+<!-- ORDER DETAILS -->
+
+
+<div class="order-box">
+
+
+<h3>
+🧾 Order Summary
+</h3>
+
+
+
+<p>
+🆔 Order ID:
+<b><span id="orderID"></span></b>
+</p>
+
+<p>
+📅 Order Date:
+<b id="date"></b>
+</p>
+
+
+
+<p>
+👤 Customer Name:
+<b><span id="customerName"></span></b>
+</p>
+
+
+
+
+<p>
+🍕 Ordered Items:
+<b><span id="items"></span></b>
+</p>
+
+
+
+
+<p>
+🔢 Quantity:
+<b><span id="quantity"></span></b>
+</p>
+
+
+
+
+<p>
+💰 Total Bill:
+<b>₹<span id="total"></span></b>
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+<p>
+Thank you for choosing 
+<b>Foodie's Delight</b>.
+</p>
+
+
+
+<p>
+👨‍🍳 Our chefs have started preparing your delicious meal.
+</p>
+
+
+
+<p>
+🛵 Your order will be delivered within 
+<b>30 - 45 minutes</b>.
+</p>
+
+
+
+<p>
+📞 You will receive a confirmation call shortly.
+</p>
+
+
+
+
+
+<br>
+
+
+
+
+<a href="index.html">
+
+<button>
+🏠 Back To Home
+</button>
+
+</a>
+
+
+
+&nbsp;&nbsp;
+
+
+
+
+<a href="menu.html">
+
+<button>
+🍔 Order Again
+</button>
+
+</a>
+
+
+
+</main>
+
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Foodie's Delight | Thank You ❤️
+</p>
+
+</footer>
+
+
+
+
+
+
+
+<script>
+
+
+document.getElementById("orderID").innerHTML =
+localStorage.getItem("orderID") || "Not Available";
+
+
+document.getElementById("customerName").innerHTML =
+localStorage.getItem("customerName") || "Guest";
+
+
+document.getElementById("items").innerHTML =
+localStorage.getItem("items") || "No Items Selected";
+
+
+document.getElementById("quantity").innerHTML =
+localStorage.getItem("quantity") || "1";
+
+
+document.getElementById("total").innerHTML =
+localStorage.getItem("total") || "0";
+
+document.getElementById("date").innerHTML =
+new Date().toLocaleDateString();
+
+setTimeout(function(){
+
+    localStorage.clear();
+
+}, 60000);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

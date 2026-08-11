@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Foodie's Delight | Reviews</title>
+
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff8f0;
+}
+
+
+/* Header */
+
+header{
+    background:#ff6b35;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+
+/* Navigation */
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+
+/* Title */
+
+.title{
+
+    text-align:center;
+    margin:30px;
+
+}
+
+.title h2{
+    color:#ff6b35;
+    font-size:32px;
+}
+
+
+/* Review Cards */
+
+.reviews{
+
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+
+}
+
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.card h3{
+
+    color:#ff6b35;
+    margin-bottom:10px;
+
+}
+
+
+.stars{
+
+    color:gold;
+    font-size:22px;
+
+}
+
+
+/* Review Form */
+
+
+.form-box{
+
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+input,
+textarea,
+select{
+
+    width:100%;
+    padding:12px;
+    margin:10px 0 20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+
+}
+
+
+button{
+
+    background:#ff6b35;
+    color:white;
+    padding:12px 30px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#e85a2a;
+
+}
+
+
+/* Footer */
+
+footer{
+
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🍽️ Foodie's Delight</h1>
+
+<p>
+Fresh Ingredients • Delicious Taste • Happy Customers
+</p>
+
+</header>
+
+
+
+<nav>
+
+<a href="index.html">🏠 Home</a>
+
+<a href="menu.html">🍔 Menu</a>
+
+<a href="about.html">👨‍🍳 About</a>
+
+<a href="gallery.html">🖼️ Gallery</a>
+
+<a href="contact.html">📞 Contact</a>
+
+<a href="review.html">💬 Reviews</a>
+
+</nav>
+
+
+
+<section class="title">
+
+<h2>⭐ Customer Reviews</h2>
+
+<p>
+See what our customers say about our food and service.
+</p>
+
+</section>
+
+
+
+<section class="reviews">
+
+
+<div class="card">
+
+<h3>Rahul Sharma</h3>
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"Excellent food quality. The pizza was fresh and delicious.
+Fast delivery and great service!"
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Priya Singh</h3>
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"Best restaurant experience. The burgers are amazing
+and prices are affordable."
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Arjun Kumar</h3>
+
+<div class="stars">
+⭐⭐⭐⭐
+</div>
+
+<p>
+"Beautiful restaurant atmosphere and friendly staff.
+Loved the pasta!"
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Ananya Patel</h3>
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"Fresh ingredients and tasty desserts.
+I will definitely order again."
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+<section class="form-box">
+
+
+<h2>✍️ Write Your Review</h2>
+
+
+<form action="review-thankyou.html" method="get">
+
+
+<label>Name</label>
+
+<input type="text"
+placeholder="Enter your name"
+required>
+
+
+
+<label>Email</label>
+
+<input type="email"
+placeholder="Enter your email"
+required>
+
+
+
+<label>Your Rating</label>
+
+<select>
+
+<option>⭐⭐⭐⭐⭐ Excellent</option>
+
+<option>⭐⭐⭐⭐ Very Good</option>
+
+<option>⭐⭐⭐ Good</option>
+
+<option>⭐⭐ Average</option>
+
+</select>
+
+
+
+<label>Your Review</label>
+
+<textarea rows="5"
+placeholder="Write your feedback..."
+required></textarea>
+
+
+
+<button type="submit">
+Submit Review
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+<footer>
+
+<h3>🍽️ Foodie's Delight</h3>
+
+<p>
+Thank you for sharing your experience ❤️
+</p>
+
+<p>
+© 2026 Foodie's Delight. All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+</body>
+
+</html>

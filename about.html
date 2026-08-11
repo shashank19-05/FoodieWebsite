@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Foodie's Delight | About Us</title>
+
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
+
+
+<style>
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+
+}
+
+
+
+body{
+
+    background:#fff8f0;
+
+    color:#333;
+
+}
+
+
+
+/* ================= HEADER ================= */
+
+
+header{
+
+    background:linear-gradient(
+    45deg,
+    #ff6b35,
+    #ff9800
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+
+header h1{
+
+    font-size:42px;
+
+}
+
+
+
+header p{
+
+    font-size:20px;
+
+}
+
+
+
+/* ================= NAVIGATION ================= */
+
+
+nav{
+
+    background:#222;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:12px;
+
+    font-weight:bold;
+
+    font-size:17px;
+
+}
+
+
+
+nav a:hover{
+
+    color:#ff9800;
+
+}
+
+
+
+/* ================= MAIN ================= */
+
+
+main{
+
+    padding:20px;
+
+}
+
+
+
+section article{
+
+    width:85%;
+
+    margin:35px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+
+
+section article:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+article h2{
+
+    color:#ff6b35;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+
+
+
+article img{
+
+    width:450px;
+
+    max-width:90%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    margin:20px;
+
+    transition:.4s;
+
+}
+
+
+
+article img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+article p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    margin:15px;
+
+}
+
+
+
+
+
+/* ================= CHEF TABLE ================= */
+
+
+table{
+
+    width:90%;
+
+    margin:25px auto;
+
+    border-collapse:collapse;
+
+}
+
+
+
+th{
+
+    background:#ff6b35;
+
+    color:white;
+
+    padding:15px;
+
+    font-size:18px;
+
+}
+
+
+
+td{
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+
+
+tr:hover{
+
+    background:#fff0e6;
+
+}
+
+
+
+
+
+/* ================= ASIDE ================= */
+
+
+aside{
+
+    width:85%;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.15);
+
+}
+
+
+
+aside h2{
+
+    text-align:center;
+
+    color:#ff6b35;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+
+
+aside ul{
+
+    list-style:none;
+
+}
+
+
+
+aside li{
+
+    background:#fff8f0;
+
+    margin:12px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+
+
+aside li:hover{
+
+    background:#ff6b35;
+
+    color:white;
+
+    transform:translateX(10px);
+
+}
+
+
+
+
+
+/* ================= FOOTER ================= */
+
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+footer h2{
+
+    color:#ff9800;
+
+}
+
+
+
+footer p{
+
+    margin:8px;
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:700px){
+
+
+header h1{
+
+    font-size:30px;
+
+}
+
+
+nav a{
+
+    display:block;
+
+    margin:10px;
+
+}
+
+
+section article,
+aside{
+
+    width:95%;
+
+}
+
+
+
+article img{
+
+    width:100%;
+
+}
+
+
+
+table{
+
+    font-size:14px;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ================= HEADER ================= -->
+
+
+<header>
+
+
+<h1>
+🍽️ Foodie's Delight
+</h1>
+
+
+<p>
+<strong>Serving Happiness One Plate at a Time</strong>
+</p>
+
+
+</header>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">🏠 Home</a>
+
+<a href="menu.html">🍔 Menu</a>
+
+<a href="about.html">👨‍🍳 About Us</a>
+
+<a href="gallery.html">🖼️ Gallery</a>
+
+<a href="review.html">💬 Reviews</a>
+
+<a href="contact.html">📞 Contact</a>
+
+
+</nav>
+
+
+
+
+
+<main>
+
+
+
+<section>
+
+<article>
+
+
+<h2>
+📖 Our Company Story
+</h2>
+
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600"
+alt="Restaurant">
+
+
+<p>
+
+Foodie's Delight began with a simple dream—to serve delicious,
+fresh, and affordable food that brings people together.
+
+</p>
+
+
+<p>
+
+Every recipe is prepared using quality ingredients and passion,
+making every meal a memorable experience.
+
+</p>
+
+
+</article>
+
+</section>
+
+
+
+
+<section>
+
+<article>
+
+
+<h2>
+🎯 Our Mission
+</h2>
+
+
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600"
+alt="Mission">
+
+
+<p>
+
+Our mission is to provide delicious, hygienic, and affordable food
+with exceptional customer service.
+
+</p>
+
+
+</article>
+
+</section>
+
+
+
+
+
+<section>
+
+<article>
+
+
+<h2>
+🌍 Our Vision
+</h2>
+
+
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600"
+alt="Vision">
+
+
+<p>
+
+We aim to become the most loved restaurant brand by serving
+high-quality meals and creating smiles.
+
+</p>
+
+
+</article>
+
+</section>
+
+
+
+
+
+<section>
+
+<article>
+
+
+<h2>
+👨‍🍳 Meet Our Chef Team
+</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>Chef</th>
+
+<th>Speciality</th>
+
+<th>Experience</th>
+
+</tr>
+
+
+<tr>
+
+<td>👨‍🍳 Chef Rahul</td>
+
+<td>Italian Cuisine</td>
+
+<td>12 Years</td>
+
+</tr>
+
+
+<tr>
+
+<td>👩‍🍳 Chef Priya</td>
+
+<td>Desserts & Bakery</td>
+
+<td>10 Years</td>
+
+</tr>
+
+
+<tr>
+
+<td>👨‍🍳 Chef Arjun</td>
+
+<td>Fast Food</td>
+
+<td>8 Years</td>
+
+</tr>
+
+
+</table>
+
+
+</article>
+
+</section>
+
+
+</main>
+
+
+
+
+
+<aside>
+
+
+<h2>
+⭐ Why Choose Us?
+</h2>
+
+
+<ul>
+
+
+<li>✅ Fresh & Premium Ingredients</li>
+
+<li>👨‍🍳 Experienced Professional Chefs</li>
+
+<li>🚚 Fast Home Delivery</li>
+
+<li>💯 100% Hygienic Kitchen</li>
+
+<li>😊 Friendly Customer Service</li>
+
+<li>💰 Affordable Prices</li>
+
+<li>🎉 Exciting Weekly Offers</li>
+
+<li>❤️ Loved by Thousands of Customers</li>
+
+
+</ul>
+
+
+</aside>
+
+
+
+
+
+<footer>
+
+
+<h2>
+📞 Contact Us
+</h2>
+
+
+<p>
+📍 Foodie's Delight, Bengaluru, India
+</p>
+
+
+<p>
+📞 +91 98765 43210
+</p>
+
+
+<p>
+📧 foodiesdelight@email.com
+</p>
+
+
+<hr>
+
+
+<p>
+© 2026 Foodie's Delight. All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+</body>
+
+</html>
