@@ -10,131 +10,155 @@
 
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 
-<meta name="description" content="Explore our delicious menu at Foodie's Delight">
-
+<meta name="description"
+content="Explore our delicious menu at Foodie's Delight">
 
 <style>
 
-/* ===== GLOBAL ===== */
+/* =====================================================
+   GLOBAL
+===================================================== */
 
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Segoe UI',Arial,sans-serif;
+    font-family:'Segoe UI',Arial,Helvetica,sans-serif;
 }
 
+html{
+    scroll-behavior:smooth;
+}
 
 body{
     background:#fff8f0;
     color:#333;
+    line-height:1.6;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+button,
+input,
+select,
+textarea{
+    font:inherit;
 }
 
 
-
-/* ===== HEADER ===== */
-
+/* =====================================================
+   HEADER
+===================================================== */
 
 header{
-
     background:linear-gradient(45deg,#ff6b35,#ff9800);
-
     color:white;
-
-    padding:25px;
-
+    padding:25px 15px;
     text-align:center;
-
     box-shadow:0 5px 15px rgba(0,0,0,.2);
-
 }
-
 
 header h1{
-
     font-size:40px;
-
+    line-height:1.2;
+    margin-bottom:8px;
 }
-
 
 header p{
-
     font-size:20px;
-
 }
 
 
-
-/* ===== NAV ===== */
-
+/* =====================================================
+   NAVIGATION
+===================================================== */
 
 nav{
-
     background:#222;
+    padding:15px 20px;
 
-    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 
-    text-align:center;
+    flex-wrap:wrap;
+    gap:8px 15px;
 
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
 }
-
 
 nav a{
-
     color:white;
-
     text-decoration:none;
 
-    margin:12px;
+    padding:8px 12px;
 
     font-size:17px;
-
     font-weight:bold;
 
-}
+    border-radius:6px;
 
+    transition:.3s;
+}
 
 nav a:hover{
-
     color:#ff9800;
-
+    background:#333;
 }
 
 
+/* =====================================================
+   MAIN
+===================================================== */
 
-/* ===== MAIN ===== */
+main{
+    width:100%;
+}
 
-
-main>h2{
-
+main > h2{
     text-align:center;
 
-    margin:30px;
+    margin:40px 20px 15px;
 
     color:#ff6b35;
 
     font-size:35px;
-
 }
 
-
-
-main>p{
-
+main > p{
     text-align:center;
 
     font-size:18px;
 
+    padding:0 20px;
+
+    margin-bottom:25px;
+}
+
+main > hr{
+    width:90%;
+    margin:20px auto;
+
+    border:none;
+    border-top:1px solid #ddd;
 }
 
 
-
-/* ===== FOOD CARD ===== */
-
+/* =====================================================
+   MENU SECTIONS
+===================================================== */
 
 section article{
-
     width:85%;
+    max-width:1000px;
 
     margin:35px auto;
 
@@ -144,31 +168,37 @@ section article{
 
     border-radius:20px;
 
-    box-shadow:
-    0 5px 20px rgba(0,0,0,.15);
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
 
+    transition:.3s;
 }
 
+section article:hover{
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
+}
 
 article h2{
-
     text-align:center;
 
     color:#ff6b35;
 
     margin-bottom:20px;
 
+    font-size:30px;
 }
 
 
+/* =====================================================
+   FOOD IMAGES
+===================================================== */
 
 article img{
-
     display:block;
 
-    margin:auto;
+    margin:0 auto 25px;
 
-    width:300px;
+    width:100%;
+    max-width:350px;
 
     height:220px;
 
@@ -177,441 +207,975 @@ article img{
     border-radius:15px;
 
     transition:.4s;
-
 }
-
 
 article img:hover{
-
-    transform:scale(1.05);
-
+    transform:scale(1.03);
 }
 
 
+/* =====================================================
+   TABLE
+===================================================== */
 
-/* ===== TABLE ===== */
-
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    border-radius:10px;
+}
 
 table{
-
-    width:90%;
-
-    margin:25px auto;
+    width:100%;
 
     border-collapse:collapse;
 
+    margin:10px auto;
+
+    min-width:400px;
 }
 
-
-
-th{
-
-    background:#ff6b35;
-
-    color:white;
-
-    padding:15px;
-
-}
-
-
+th,
 td{
-
-    padding:15px;
+    padding:14px;
 
     text-align:center;
 
     border:1px solid #ddd;
-
 }
 
+th{
+    background:#ff6b35;
 
-tr:hover{
+    color:white;
 
+    font-size:16px;
+}
+
+td{
+    background:white;
+
+    font-size:16px;
+}
+
+tr:hover td{
     background:#fff0e6;
+}
+
+
+/* =====================================================
+   TODAY'S SPECIAL
+===================================================== */
+
+.special-combo{
+    width:85%;
+    max-width:1000px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    text-align:center;
+}
+
+.special-combo h2{
+    color:#ff6b35;
+
+    font-size:32px;
+
+    margin-bottom:20px;
+}
+
+.special-combo img{
+    width:100%;
+    max-width:500px;
+
+    height:280px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin:15px auto 20px;
+}
+
+.special-combo p{
+    font-size:18px;
+
+    margin:10px;
+}
+
+.special-combo h3{
+    color:#e85a2a;
+
+    font-size:28px;
+
+    margin-top:15px;
+}
+
+
+/* =====================================================
+   ORDER FORM
+===================================================== */
+
+#order{
+    width:85%;
+    max-width:1000px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+    scroll-margin-top:90px;
+}
+
+#order h2{
+    text-align:center;
+
+    color:#ff6b35;
+
+    font-size:32px;
+
+    margin-bottom:25px;
+}
+
+#order form{
+    width:100%;
+}
+
+#order fieldset{
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+}
+
+#order legend{
+    color:#ff6b35;
+
+    padding:0 8px;
+
+    font-size:18px;
+}
+
+#order label{
+    display:block;
+
+    font-weight:bold;
+
+    margin-top:12px;
+
+    margin-bottom:5px;
+}
+
+#order input[type="text"],
+#order input[type="email"],
+#order input[type="tel"],
+#order input[type="number"],
+#order input[type="time"],
+#order select,
+#order textarea{
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    outline:none;
+
+    background:white;
+
+    transition:.3s;
+}
+
+#order input:focus,
+#order select:focus,
+#order textarea:focus{
+    border-color:#ff6b35;
+
+    box-shadow:0 0 5px rgba(255,107,53,.3);
+}
+
+#order textarea{
+    resize:vertical;
+
+    min-height:100px;
+}
+
+#order select[multiple]{
+    min-height:230px;
+}
+
+#order input[type="radio"],
+#order input[type="checkbox"]{
+    width:auto;
+
+    margin-right:6px;
+
+    accent-color:#ff6b35;
+}
+
+#order p{
+    font-size:14px;
+
+    color:#666;
+
+    margin:5px 0 15px;
+}
+
+#order input[type="submit"],
+#order input[type="reset"]{
+    width:auto;
+
+    padding:13px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+    margin-right:10px;
+
+    transition:.3s;
+}
+
+#order input[type="submit"]{
+    background:#ff6b35;
+
+    color:white;
+}
+
+#order input[type="reset"]{
+    background:#555;
+
+    color:white;
+}
+
+#order input[type="submit"]:hover{
+    background:#e85a2a;
+
+    transform:translateY(-2px);
+}
+
+#order input[type="reset"]:hover{
+    background:#333;
+
+    transform:translateY(-2px);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    margin-top:40px;
+}
+
+footer h2{
+    color:#ff9800;
+
+    margin-bottom:15px;
+}
+
+footer p{
+    font-size:15px;
+
+    line-height:1.8;
+
+    margin:5px 0;
+}
+
+footer hr{
+    width:80%;
+
+    margin:20px auto;
+
+    border:none;
+
+    border-top:1px solid #555;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width:900px){
+
+    header h1{
+        font-size:36px;
+    }
+
+    header p{
+        font-size:18px;
+    }
+
+    nav{
+        padding:12px;
+    }
+
+    nav a{
+        font-size:16px;
+    }
+
+    section article{
+        width:90%;
+    }
+
+    .special-combo{
+        width:90%;
+    }
+
+    #order{
+        width:90%;
+    }
 
 }
 
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width:600px){
+
+    /* Header */
+
+    header{
+        padding:20px 12px;
+    }
+
+    header h1{
+        font-size:29px;
+    }
+
+    header p{
+        font-size:15px;
+    }
+
+
+    /* Navigation */
+
+    nav{
+        padding:10px 8px;
+
+        gap:5px 7px;
+
+        position:relative;
+    }
+
+    nav a{
+        font-size:13px;
+
+        padding:7px 8px;
+    }
+
+
+    /* Main */
+
+    main > h2{
+        font-size:28px;
+
+        margin:30px 10px 12px;
+    }
+
+    main > p{
+        font-size:15px;
+
+        padding:0 15px;
+    }
+
+
+    /* Menu Cards */
+
+    section article{
+        width:94%;
+
+        padding:17px;
+
+        margin:25px auto;
+
+        border-radius:15px;
+    }
+
+    article h2{
+        font-size:25px;
+
+        margin-bottom:15px;
+    }
+
+
+    /* Images */
+
+    article img{
+        height:200px;
+
+        margin-bottom:20px;
+    }
+
+
+    /* Tables */
+
+    .table-wrapper{
+        overflow-x:auto;
+    }
+
+    table{
+        min-width:360px;
+
+        font-size:14px;
+    }
+
+    th,
+    td{
+        padding:10px 7px;
+
+        font-size:14px;
+    }
+
+
+    /* Special */
+
+    .special-combo{
+        width:94%;
+
+        padding:18px;
+
+        margin:30px auto;
+    }
+
+    .special-combo h2{
+        font-size:26px;
+    }
+
+    .special-combo img{
+        height:220px;
+    }
+
+    .special-combo p{
+        font-size:15px;
+    }
+
+    .special-combo h3{
+        font-size:25px;
+    }
+
+
+    /* Order */
+
+    #order{
+        width:94%;
+
+        padding:17px;
+
+        margin:35px auto;
+
+        border-radius:15px;
+    }
+
+    #order h2{
+        font-size:27px;
+    }
+
+    #order fieldset{
+        padding:15px;
+
+        border-radius:10px;
+    }
+
+    #order legend{
+        font-size:16px;
+    }
+
+    #order input[type="submit"],
+    #order input[type="reset"]{
+        width:100%;
+
+        margin:5px 0 10px;
+    }
+
+    #order select[multiple]{
+        min-height:220px;
+    }
+
+    #order p{
+        font-size:13px;
+    }
+
+
+    /* Footer */
+
+    footer{
+        padding:25px 12px;
+    }
+
+    footer h2{
+        font-size:25px;
+    }
+
+    footer p{
+        font-size:13px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media (max-width:380px){
+
+    header h1{
+        font-size:25px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+    nav{
+        gap:4px;
+    }
+
+    nav a{
+        font-size:12px;
+
+        padding:6px;
+    }
+
+    main > h2{
+        font-size:25px;
+    }
+
+    article h2{
+        font-size:23px;
+    }
+
+    article img{
+        height:180px;
+    }
+
+    table{
+        min-width:330px;
+    }
+
+    th,
+    td{
+        padding:8px 5px;
+
+        font-size:13px;
+    }
+
+    .special-combo h2{
+        font-size:23px;
+    }
+
+    .special-combo img{
+        height:190px;
+    }
+
+    #order h2{
+        font-size:24px;
+    }
+
+}
+
+
+/* =====================================================
+   LANDSCAPE MOBILE
+===================================================== */
+
+@media (max-height:500px) and (orientation:landscape){
+
+    header{
+        padding:15px;
+    }
+
+    nav{
+        position:relative;
+    }
+
+    section article{
+        margin:20px auto;
+    }
+
+}
 
 </style>
 
-
 </head>
-
 
 
 <body>
 
 
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
 <header>
 
-<h1>🍽️ Foodie's Delight</h1>
+    <h1>
+        🍽️ Foodie's Delight
+    </h1>
 
-<p>
-<strong>Our Delicious Food Menu</strong>
-</p>
+    <p>
+        <strong>Our Delicious Food Menu</strong>
+    </p>
 
 </header>
 
 
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
 
 <nav>
 
-<a href="index.html">🏠 Home</a>
+    <a href="index.html">
+        🏠 Home
+    </a>
 
-<a href="menu.html">🍔 Menu</a>
+    <a href="menu.html">
+        🍔 Menu
+    </a>
 
-<a href="#order">🛒 Order Now</a>
+    <a href="#order">
+        🛒 Order Now
+    </a>
 
-<a href="about.html">👨‍🍳 About Us</a>
+    <a href="about.html">
+        👨‍🍳 About Us
+    </a>
 
-<a href="gallery.html">🖼️ Gallery</a>
+    <a href="gallery.html">
+        🖼️ Gallery
+    </a>
 
-<a href="review.html">💬 Reviews</a>
+    <a href="review.html">
+        💬 Reviews
+    </a>
 
-<a href="contact.html">📞 Contact</a>
+    <a href="contact.html">
+        📞 Contact
+    </a>
 
 </nav>
 
 
+<!-- =====================================================
+     MAIN MENU
+===================================================== -->
 
 <main>
 
+    <h2>
+        🍴 Explore Our Menu
+    </h2>
 
-<h2>
-🍴 Explore Our Menu
-</h2>
+    <p>
+        Freshly prepared dishes made with premium ingredients.
+    </p>
 
+    <hr>
 
-<p>
-Freshly prepared dishes made with premium ingredients.
-</p>
 
+    <!-- =================================================
+         PIZZA
+    ================================================= -->
 
+    <section>
 
-<hr>
+        <article>
 
+            <h2>
+                🍕 Pizza
+            </h2>
 
+            <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+                alt="Pizza"
+            >
 
-<section>
+            <div class="table-wrapper">
 
-<article>
+                <table>
 
-<h2>🍕 Pizza</h2>
+                    <tr>
+                        <th>Pizza</th>
+                        <th>Price</th>
+                    </tr>
 
+                    <tr>
+                        <td>Margherita Pizza</td>
+                        <td>₹249</td>
+                    </tr>
 
-<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
-alt="Pizza">
+                    <tr>
+                        <td>Veg Supreme</td>
+                        <td>₹299</td>
+                    </tr>
 
+                    <tr>
+                        <td>Farm House</td>
+                        <td>₹349</td>
+                    </tr>
 
-<table border="1">
+                    <tr>
+                        <td>Chicken Pepperoni</td>
+                        <td>₹399</td>
+                    </tr>
 
+                </table>
 
-<tr>
+            </div>
 
-<th>Pizza</th>
+        </article>
 
-<th>Price</th>
+    </section>
 
-</tr>
 
+    <!-- =================================================
+         BURGERS
+    ================================================= -->
 
-<tr>
+    <section>
 
-<td>Margherita Pizza</td>
+        <article>
 
-<td>₹249</td>
+            <h2>
+                🍔 Burgers
+            </h2>
 
-</tr>
+            <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                alt="Burger"
+            >
 
+            <div class="table-wrapper">
 
-<tr>
+                <table>
 
-<td>Veg Supreme</td>
+                    <tr>
+                        <th>Burger</th>
+                        <th>Price</th>
+                    </tr>
 
-<td>₹299</td>
+                    <tr>
+                        <td>Veg Burger</td>
+                        <td>₹149</td>
+                    </tr>
 
-</tr>
+                    <tr>
+                        <td>Chicken Burger</td>
+                        <td>₹199</td>
+                    </tr>
 
+                    <tr>
+                        <td>Cheese Burger</td>
+                        <td>₹229</td>
+                    </tr>
 
-<tr>
+                    <tr>
+                        <td>Double Patty Burger</td>
+                        <td>₹299</td>
+                    </tr>
 
-<td>Farm House</td>
+                </table>
 
-<td>₹349</td>
+            </div>
 
-</tr>
+        </article>
 
+    </section>
 
-<tr>
 
-<td>Chicken Pepperoni</td>
+    <!-- =================================================
+         PASTA
+    ================================================= -->
 
-<td>₹399</td>
+    <section>
 
-</tr>
+        <article>
 
+            <h2>
+                🍝 Pasta
+            </h2>
 
-</table>
+            <img
+                src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500"
+                alt="Pasta"
+            >
 
+            <div class="table-wrapper">
 
-</article>
+                <table>
 
-</section>
+                    <tr>
+                        <th>Pasta</th>
+                        <th>Price</th>
+                    </tr>
 
+                    <tr>
+                        <td>White Sauce Pasta</td>
+                        <td>₹249</td>
+                    </tr>
 
+                    <tr>
+                        <td>Red Sauce Pasta</td>
+                        <td>₹239</td>
+                    </tr>
 
-<section>
+                    <tr>
+                        <td>Mixed Sauce Pasta</td>
+                        <td>₹269</td>
+                    </tr>
 
-<article>
+                </table>
 
+            </div>
 
-<h2>🍔 Burgers</h2>
+        </article>
 
+    </section>
 
-<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
-alt="Burger">
 
+    <!-- =================================================
+         DESSERTS
+    ================================================= -->
 
-<table border="1">
+    <section>
 
+        <article>
 
-<tr>
+            <h2>
+                🍰 Desserts
+            </h2>
 
-<th>Burger</th>
+            <img
+                src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500"
+                alt="Dessert"
+            >
 
-<th>Price</th>
+            <div class="table-wrapper">
 
-</tr>
+                <table>
 
+                    <tr>
+                        <th>Dessert</th>
+                        <th>Price</th>
+                    </tr>
 
-<tr>
+                    <tr>
+                        <td>Chocolate Cake</td>
+                        <td>₹149</td>
+                    </tr>
 
-<td>Veg Burger</td>
+                    <tr>
+                        <td>Ice Cream</td>
+                        <td>₹99</td>
+                    </tr>
 
-<td>₹149</td>
+                    <tr>
+                        <td>Brownie</td>
+                        <td>₹169</td>
+                    </tr>
 
-</tr>
+                </table>
 
+            </div>
 
-<tr>
+        </article>
 
-<td>Chicken Burger</td>
+    </section>
 
-<td>₹199</td>
 
-</tr>
+    <!-- =================================================
+         DRINKS
+    ================================================= -->
 
+    <section>
 
-<tr>
+        <article>
 
-<td>Cheese Burger</td>
+            <h2>
+                🥤 Drinks
+            </h2>
 
-<td>₹229</td>
+            <img
+                src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500"
+                alt="Drinks"
+            >
 
-</tr>
+            <div class="table-wrapper">
 
+                <table>
 
-<tr>
+                    <tr>
+                        <th>Drink</th>
+                        <th>Price</th>
+                    </tr>
 
-<td>Double Patty Burger</td>
+                    <tr>
+                        <td>Cold Coffee</td>
+                        <td>₹149</td>
+                    </tr>
 
-<td>₹299</td>
+                    <tr>
+                        <td>Fresh Lime Soda</td>
+                        <td>₹89</td>
+                    </tr>
 
-</tr>
+                    <tr>
+                        <td>Mango Shake</td>
+                        <td>₹129</td>
+                    </tr>
 
+                    <tr>
+                        <td>Soft Drink</td>
+                        <td>₹69</td>
+                    </tr>
 
-</table>
+                </table>
 
+            </div>
 
-</article>
+        </article>
 
-</section>
-<!-- ================= PASTA ================= -->
-
-<section>
-
-<article>
-
-<h2>🍝 Pasta</h2>
-
-
-<img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500"
-alt="Pasta">
-
-
-<table border="1">
-
-
-<tr>
-<th>Pasta</th>
-<th>Price</th>
-</tr>
-
-
-<tr>
-<td>White Sauce Pasta</td>
-<td>₹249</td>
-</tr>
-
-
-<tr>
-<td>Red Sauce Pasta</td>
-<td>₹239</td>
-</tr>
-
-
-<tr>
-<td>Mixed Sauce Pasta</td>
-<td>₹269</td>
-</tr>
-
-
-</table>
-
-
-</article>
-
-</section>
-
-
-
-<!-- ================= DESSERTS ================= -->
-
-
-<section>
-
-<article>
-
-
-<h2>🍰 Desserts</h2>
-
-
-<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500"
-alt="Dessert">
-
-
-<table border="1">
-
-
-<tr>
-
-<th>Dessert</th>
-
-<th>Price</th>
-
-</tr>
-
-
-<tr>
-
-<td>Chocolate Cake</td>
-
-<td>₹149</td>
-
-</tr>
-
-
-<tr>
-
-<td>Ice Cream</td>
-
-<td>₹99</td>
-
-</tr>
-
-
-<tr>
-
-<td>Brownie</td>
-
-<td>₹169</td>
-
-</tr>
-
-
-</table>
-
-
-</article>
-
-</section>
-
-
-
-
-<!-- ================= DRINKS ================= -->
-
-
-<section>
-
-<article>
-
-
-<h2>🥤 Drinks</h2>
-
-
-<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500"
-alt="Drinks">
-
-
-<table border="1">
-
-
-<tr>
-
-<th>Drink</th>
-
-<th>Price</th>
-
-</tr>
-
-
-<tr>
-
-<td>Cold Coffee</td>
-
-<td>₹149</td>
-
-</tr>
-
-
-<tr>
-
-<td>Fresh Lime Soda</td>
-
-<td>₹89</td>
-
-</tr>
-
-
-<tr>
-
-<td>Mango Shake</td>
-
-<td>₹129</td>
-
-</tr>
-
-
-<tr>
-
-<td>Soft Drink</td>
-
-<td>₹69</td>
-
-</tr>
-
-
-</table>
-
-
-</article>
-
-</section>
-
-
+    </section>
 
 </main>
 
@@ -619,555 +1183,574 @@ alt="Drinks">
 <hr>
 
 
-
-
-<!-- ================= TODAY SPECIAL ================= -->
-
+<!-- =====================================================
+     TODAY'S SPECIAL
+===================================================== -->
 
 <aside>
 
+    <section class="special-combo">
 
-<section style="
-width:85%;
-margin:30px auto;
-background:white;
-padding:25px;
-border-radius:20px;
-box-shadow:0 5px 20px rgba(0,0,0,.15);
-text-align:center;
-">
+        <h2>
+            🎁 Today's Special Combo
+        </h2>
 
+        <img
+            src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500"
+            alt="Special Food Combo"
+        >
 
-<h2 style="color:#ff6b35;">
-🎁 Today's Special Combo
-</h2>
+        <p>
+            🍕 Pizza + 🍔 Burger + 🥤 Soft Drink + 🍰 Dessert
+        </p>
 
+        <h3>
+            Only ₹499
+        </h3>
 
-<img 
-src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500"
-alt="Combo"
-style="
-width:350px;
-max-width:90%;
-border-radius:15px;
-">
-
-
-<p>
-
-🍕 Pizza + 🍔 Burger + 🥤 Soft Drink + 🍰 Dessert
-
-</p>
-
-
-<h3>
-Only ₹499
-</h3>
-
-
-</section>
-
+    </section>
 
 </aside>
 
 
-
-
 <hr>
 
 
+<!-- =====================================================
+     ORDER FORM
+===================================================== -->
 
+<section id="order">
 
-<!-- ================= ORDER FORM ================= -->
+    <h2>
+        🛒 Order Your Food
+    </h2>
 
 
-<section id="order" style="
-width:85%;
-margin:40px auto;
-background:white;
-padding:30px;
-border-radius:20px;
-box-shadow:0 5px 20px rgba(0,0,0,.2);
-">
+    <form
+        action="thankyou.html"
+        method="get"
+        onsubmit="return saveOrder()"
+    >
 
 
-<h2 align="center">
-🛒 Order Your Food
-</h2>
+        <!-- CUSTOMER DETAILS -->
 
+        <fieldset>
 
+            <legend>
+                <b>Customer Details</b>
+            </legend>
 
-<form action="thankyou.html" method="get" onsubmit="return saveOrder()">
 
+            <label for="name">
+                Full Name
+            </label>
 
-<fieldset>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+            >
 
 
-<legend>
-<b>Customer Details</b>
-</legend>
+            <label for="email">
+                Email
+            </label>
 
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
 
 
-<label>
-Full Name
-</label>
+            <label for="phone">
+                Phone Number
+            </label>
 
-<input type="text"
-name="name"
-placeholder="Enter your name"
-required>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="9876543210"
+                required
+            >
 
 
+            <label for="address">
+                Address
+            </label>
 
-<label>
-Email
-</label>
+            <textarea
+                id="address"
+                name="address"
+                rows="4"
+                placeholder="Enter your address"
+            ></textarea>
 
-<input type="email"
-name="email"
-placeholder="Enter your email"
-required>
 
+            <label for="city">
+                City
+            </label>
 
+            <input
+                type="text"
+                id="city"
+                name="city"
+                placeholder="Enter your city"
+            >
 
-<label>
-Phone Number
-</label>
 
-<input type="tel"
-name="phone"
-placeholder="9876543210"
-required>
+            <label for="pincode">
+                Pincode
+            </label>
 
+            <input
+                type="number"
+                id="pincode"
+                name="pincode"
+                placeholder="560001"
+            >
 
+        </fieldset>
 
-<label>
-Address
-</label>
 
-<textarea rows="4"
-placeholder="Enter your address"></textarea>
+        <!-- ORDER DETAILS -->
 
+        <fieldset>
 
+            <legend>
+                <b>Order Details</b>
+            </legend>
 
-<label>
-City
-</label>
 
-<input type="text">
+            <label for="category">
+                Food Category
+            </label>
 
+            <select id="category">
 
+                <option>Pizza</option>
 
-<label>
-Pincode
-</label>
+                <option>Burger</option>
 
-<input type="number">
+                <option>Pasta</option>
 
+                <option>Dessert</option>
 
-</fieldset>
+                <option>Drinks</option>
 
+            </select>
 
 
+            <label for="fooditems">
+                Select Food Items:
+            </label>
 
-<br>
 
+            <select
+                name="fooditems"
+                id="fooditems"
+                multiple
+                size="10"
+            >
 
+                <optgroup label="🍕 Pizza">
 
+                    <option value="249">
+                        Margherita Pizza - ₹249
+                    </option>
 
-<fieldset>
+                    <option value="299">
+                        Veg Supreme Pizza - ₹299
+                    </option>
 
+                    <option value="349">
+                        Farm House Pizza - ₹349
+                    </option>
 
-<legend>
-<b>Order Details</b>
-</legend>
+                    <option value="399">
+                        Chicken Pepperoni Pizza - ₹399
+                    </option>
 
+                </optgroup>
 
 
-<label>
-Food Category
-</label>
+                <optgroup label="🍔 Burger">
 
+                    <option value="149">
+                        Veg Burger - ₹149
+                    </option>
 
-<select>
+                    <option value="199">
+                        Chicken Burger - ₹199
+                    </option>
 
-<option>Pizza</option>
+                    <option value="229">
+                        Cheese Burger - ₹229
+                    </option>
 
-<option>Burger</option>
+                    <option value="299">
+                        Double Patty Burger - ₹299
+                    </option>
 
-<option>Pasta</option>
+                </optgroup>
 
-<option>Dessert</option>
 
-<option>Drinks</option>
+                <optgroup label="🍝 Pasta">
 
-</select>
+                    <option value="249">
+                        White Sauce Pasta - ₹249
+                    </option>
 
+                    <option value="239">
+                        Red Sauce Pasta - ₹239
+                    </option>
 
+                    <option value="269">
+                        Mixed Sauce Pasta - ₹269
+                    </option>
 
-<label>Select Food Items (Choose Multiple):</label><br>
+                </optgroup>
 
-<select name="fooditems" id="fooditems" multiple size="10">
 
+                <optgroup label="🍰 Desserts">
 
-    <optgroup label="🍕 Pizza">
+                    <option value="149">
+                        Chocolate Cake - ₹149
+                    </option>
 
-        <option value="249">
-Margherita Pizza - ₹249
-</option>
+                    <option value="99">
+                        Ice Cream - ₹99
+                    </option>
 
-<option value="299">
-Veg Supreme Pizza - ₹299
-</option>
+                    <option value="169">
+                        Brownie - ₹169
+                    </option>
 
-<option value="349">
-Farm House Pizza - ₹349
-</option>
+                </optgroup>
 
-<option value="399">
-Chicken Pepperoni Pizza - ₹399
-</option>
 
+                <optgroup label="🥤 Drinks">
 
-<option value="149">
-Veg Burger - ₹149
-</option>
+                    <option value="149">
+                        Cold Coffee - ₹149
+                    </option>
 
+                    <option value="89">
+                        Fresh Lime Soda - ₹89
+                    </option>
 
+                    <option value="129">
+                        Mango Shake - ₹129
+                    </option>
 
-    </optgroup>
+                    <option value="69">
+                        Soft Drink - ₹69
+                    </option>
 
+                </optgroup>
 
+            </select>
 
-    <optgroup label="🍔 Burger">
 
-        <option value="149">
-Veg Burger - ₹149
-</option>
+            <p>
+                💡 On computer: Hold <b>CTRL</b> (Windows)
+                or <b>CMD</b> (Mac) to select multiple items.
+                On mobile, tap items to select them.
+            </p>
 
-<option value="199">
-Chicken Burger - ₹199
-</option>
 
-<option value="229">
-Cheese Burger - ₹229
-</option>
+            <label for="quantity">
+                Quantity
+            </label>
 
-<option value="299">
-Double Patty Burger - ₹299
-</option>
-    </optgroup>
+            <input
+                type="number"
+                id="quantity"
+                name="quantity"
+                min="1"
+                value="1"
+                required
+            >
 
 
+            <label for="delivery">
+                Delivery Time
+            </label>
 
+            <input
+                type="time"
+                id="delivery"
+                name="delivery"
+            >
 
-    <optgroup label="🍝 Pasta">
 
-        <option value="249">
-White Sauce Pasta - ₹249
-</option>
+            <label>
+                Payment Method
+            </label>
 
-<option value="239">
-Red Sauce Pasta - ₹239
-</option>
+            <br>
 
-<option value="269">
-Mixed Sauce Pasta - ₹269
-</option>
+            <input
+                type="radio"
+                id="cod"
+                name="payment"
+                value="Cash On Delivery"
+                required
+            >
 
-    </optgroup>
+            <label
+                for="cod"
+                style="display:inline;font-weight:normal;"
+            >
+                Cash On Delivery
+            </label>
 
 
+            <input
+                type="radio"
+                id="upi"
+                name="payment"
+                value="UPI"
+            >
 
+            <label
+                for="upi"
+                style="display:inline;font-weight:normal;"
+            >
+                UPI
+            </label>
 
-    <optgroup label="🍰 Desserts">
 
-        <option value="149">
-Chocolate Cake - ₹149
-</option>
+            <input
+                type="radio"
+                id="card"
+                name="payment"
+                value="Card"
+            >
 
-<option value="99">
-Ice Cream - ₹99
-</option>
+            <label
+                for="card"
+                style="display:inline;font-weight:normal;"
+            >
+                Card
+            </label>
 
-<option value="169">
-Brownie - ₹169
-</option>
 
-    </optgroup>
+            <br><br>
 
 
+            <label for="coupon">
+                Coupon Code
+            </label>
 
+            <input
+                type="text"
+                id="coupon"
+                name="coupon"
+                placeholder="FOOD10"
+            >
 
-    <optgroup label="🥤 Drinks">
 
-        <option value="149">
-Cold Coffee - ₹149
-</option>
+            <label for="instructions">
+                Special Instructions
+            </label>
 
-<option value="89">
-Fresh Lime Soda - ₹89
-</option>
+            <textarea
+                id="instructions"
+                name="instructions"
+                rows="5"
+                placeholder="Extra cheese, less spicy..."
+            ></textarea>
 
-<option value="129">
-Mango Shake - ₹129
-</option>
 
-<option value="69">
-Soft Drink - ₹69
-</option>
+            <label
+                style="display:block;font-weight:normal;"
+            >
 
-    </optgroup>
+                <input
+                    type="checkbox"
+                    required
+                >
 
+                I agree to Terms & Conditions
 
-</select>
+            </label>
 
 
+            <br>
 
-<p>
-Hold <b>CTRL</b> (Windows) or <b>CMD</b> (Mac) to select multiple items.
-</p>
 
+            <input
+                type="submit"
+                value="Place Order"
+            >
 
-<label>
-Quantity
-</label>
+            <input
+                type="reset"
+                value="Clear Form"
+            >
 
-<input 
-type="number"
-name="quantity"
-min="1"
-value="1">
+        </fieldset>
 
-
-
-
-
-<label>
-Delivery Time
-</label>
-
-
-<input type="time">
-
-
-
-
-<label>
-Payment Method
-</label>
-
-<br>
-
-
-<input type="radio" name="payment">
-Cash On Delivery
-
-
-<input type="radio" name="payment">
-UPI
-
-
-<input type="radio" name="payment">
-Card
-
-
-
-<br><br>
-
-
-<label>
-Coupon Code
-</label>
-
-
-<input type="text"
-placeholder="FOOD10">
-
-
-
-<label>
-Special Instructions
-</label>
-
-
-<textarea rows="5"
-placeholder="Extra cheese, less spicy..."></textarea>
-
-
-
-
-<input type="checkbox" required>
-
-I agree to Terms & Conditions
-
-
-
-<br><br>
-
-
-
-<input type="submit"
-value="Place Order">
-
-
-
-<input type="reset"
-value="Clear Form">
-
-
-</fieldset>
-
-
-</form>
-
+    </form>
 
 </section>
 
 
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
+<footer>
 
+    <h2>
+        📞 Contact Us
+    </h2>
 
-<!-- ================= FOOTER ================= -->
+    <p>
+        📍 Foodie's Delight, Bengaluru
+    </p>
 
+    <p>
+        📞 +91 98765 43210
+    </p>
 
-<footer style="
-background:#222;
-color:white;
-text-align:center;
-padding:25px;
-">
+    <p>
+        📧 foodiesdelight@email.com
+    </p>
 
+    <hr>
 
-<h2>
-📞 Contact Us
-</h2>
-
-
-<p>
-📍 Foodie's Delight, Bengaluru
-</p>
-
-
-<p>
-📞 +91 98765 43210
-</p>
-
-
-<p>
-📧 foodiesdelight@email.com
-</p>
-
-
-
-<hr>
-
-
-<p>
-© 2026 Foodie's Delight. All Rights Reserved.
-</p>
-
-
+    <p>
+        © 2026 Foodie's Delight. All Rights Reserved.
+    </p>
 
 </footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
 <script>
 
 function saveOrder(){
 
+    /* Get selected food items */
 
-let items = document.querySelector(
-'select[name="fooditems"]'
-).selectedOptions;
-
-
-let selectedItems = [];
-let total = 0;
+    const items = document.querySelector(
+        'select[name="fooditems"]'
+    ).selectedOptions;
 
 
-for(let i=0;i<items.length;i++){
+    let selectedItems = [];
+
+    let total = 0;
 
 
-    selectedItems.push(items[i].text);
+    /* Check if food was selected */
 
+    if(items.length === 0){
 
-    let price =
-    items[i].text.match(/\d+/);
+        alert("Please select at least one food item.");
 
-
-    if(price){
-
-        total += Number(price[0]);
+        return false;
 
     }
 
 
+    /* Calculate total */
+
+    for(let i = 0; i < items.length; i++){
+
+        selectedItems.push(items[i].text);
+
+        const price =
+            items[i].value;
+
+        total += Number(price);
+
+    }
+
+
+    /* Get quantity */
+
+    const quantity =
+        Number(
+            document.querySelector(
+                'input[name="quantity"]'
+            ).value
+        );
+
+
+    /* Get customer name */
+
+    const name =
+        document.querySelector(
+            'input[name="name"]'
+        ).value;
+
+
+    /* Generate Order ID */
+
+    const orderID =
+        "FD" +
+        Math.floor(
+            Math.random() * 90000 + 10000
+        );
+
+
+    /* Calculate final total */
+
+    total = total * quantity;
+
+
+    /* Save data */
+
+    localStorage.setItem(
+        "customerName",
+        name
+    );
+
+
+    localStorage.setItem(
+        "items",
+        selectedItems.join("<br>")
+    );
+
+
+    localStorage.setItem(
+        "quantity",
+        quantity
+    );
+
+
+    localStorage.setItem(
+        "orderID",
+        orderID
+    );
+
+
+    localStorage.setItem(
+        "total",
+        total
+    );
+
+
+    return true;
+
 }
-
-
-
-let quantity =
-document.querySelector(
-'input[name="quantity"]'
-).value;
-
-
-
-let name =
-document.querySelector(
-'input[name="name"]'
-).value;
-
-
-
-let orderID =
-"FD" + Math.floor(Math.random()*90000+10000);
-
-
-
-total = total * quantity;
-
-
-
-localStorage.setItem(
-"customerName",
-name
-);
-
-
-
-localStorage.setItem(
-"items",
-selectedItems.join("<br>")
-);
-
-
-
-localStorage.setItem(
-"quantity",
-quantity
-);
-
-
-
-localStorage.setItem(
-"orderID",
-orderID
-);
-
-
-
-localStorage.setItem(
-"total",
-total
-);
-
-
-
-return true;
-
-
-}
-
 
 </script>
+
+
+</body>
+
+</html>

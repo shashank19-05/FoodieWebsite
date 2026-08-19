@@ -3,163 +3,343 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Thank You | Foodie's Delight</title>
+    <title>Thank You | Foodie's Delight</title>
 
-<link rel="icon" href="favicon.jpg" type="image/jpeg">
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
 
+    <style>
 
-<style>
+        /* ================= GLOBAL ================= */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Segoe UI',Arial,sans-serif;
-}
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', Arial, sans-serif;
+        }
 
+        html{
+            scroll-behavior:smooth;
+        }
 
-body{
+        body{
+            min-height:100vh;
 
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
 
-    background:
-    linear-gradient(
-    rgba(255,107,53,.7),
-    rgba(255,193,7,.5)
-    ),
-    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200");
+            padding:20px;
 
-    background-size:cover;
-    background-position:center;
+            background:
+                linear-gradient(
+                    rgba(255,107,53,.7),
+                    rgba(255,193,7,.5)
+                ),
+                url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200");
 
-}
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
 
+            overflow-x:hidden;
+        }
 
-.container{
 
-    width:90%;
-    max-width:600px;
+        /* ================= MAIN CARD ================= */
 
-    background:white;
+        .container{
 
-    text-align:center;
+            width:100%;
+            max-width:600px;
 
-    padding:45px 35px;
+            background:white;
 
-    border-radius:25px;
+            text-align:center;
 
-    box-shadow:
-    0 15px 40px rgba(0,0,0,.3);
+            padding:45px 35px;
 
-    animation:show 1s ease;
+            border-radius:25px;
 
-}
+            box-shadow:
+                0 15px 40px rgba(0,0,0,.3);
 
+            animation:show 1s ease;
 
+        }
 
-@keyframes show{
 
-    from{
-        opacity:0;
-        transform:translateY(40px);
-    }
+        /* ================= ANIMATION ================= */
 
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
+        @keyframes show{
 
-}
+            from{
+                opacity:0;
+                transform:translateY(40px);
+            }
 
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
 
+        }
 
-.icon{
 
-    font-size:70px;
+        /* ================= ICON ================= */
 
-    margin-bottom:20px;
+        .icon{
 
-}
+            width:100px;
+            height:100px;
 
+            margin:0 auto 20px;
 
+            display:flex;
 
-h1{
+            justify-content:center;
+            align-items:center;
 
-    color:#ff6b35;
+            background:#fff0e8;
 
-    font-size:35px;
+            border-radius:50%;
 
-    margin-bottom:20px;
+            font-size:60px;
 
-}
+            animation:pulse 1.5s infinite;
 
+        }
 
 
-p{
+        @keyframes pulse{
 
-    color:#555;
+            0%{
+                transform:scale(1);
+            }
 
-    font-size:18px;
+            50%{
+                transform:scale(1.08);
+            }
 
-    line-height:1.7;
+            100%{
+                transform:scale(1);
+            }
 
-    margin:15px;
+        }
 
-}
 
+        /* ================= HEADING ================= */
 
+        h1{
 
-button{
+            color:#ff6b35;
 
-    background:#ff6b35;
+            font-size:35px;
 
-    color:white;
+            line-height:1.3;
 
-    border:none;
+            margin-bottom:20px;
 
-    padding:14px 30px;
+        }
 
-    border-radius:30px;
 
-    font-size:16px;
+        /* ================= PARAGRAPHS ================= */
 
-    font-weight:bold;
+        p{
 
-    cursor:pointer;
+            color:#555;
 
-    margin-top:20px;
+            font-size:18px;
 
-    transition:.3s;
+            line-height:1.7;
 
-}
+            margin:15px 0;
 
+        }
 
 
-button:hover{
+        /* ================= BUTTON ================= */
 
-    background:#e85a2a;
+        .home-button{
 
-    transform:translateY(-5px);
+            display:inline-block;
 
-}
+            background:#ff6b35;
 
+            color:white;
 
+            border:none;
 
-a{
+            padding:14px 30px;
 
-    text-decoration:none;
+            border-radius:30px;
 
-}
+            font-size:16px;
 
+            font-weight:bold;
 
+            cursor:pointer;
 
-</style>
+            margin-top:20px;
+
+            text-decoration:none;
+
+            transition:.3s;
+
+        }
+
+
+        .home-button:hover{
+
+            background:#e85a2a;
+
+            transform:translateY(-5px);
+
+            box-shadow:
+                0 8px 20px rgba(255,107,53,.35);
+
+        }
+
+
+        /* ================= TABLET ================= */
+
+        @media(max-width:700px){
+
+            body{
+                padding:15px;
+            }
+
+            .container{
+                padding:40px 25px;
+
+                border-radius:22px;
+            }
+
+            .icon{
+                width:90px;
+                height:90px;
+
+                font-size:55px;
+            }
+
+            h1{
+                font-size:30px;
+            }
+
+            p{
+                font-size:17px;
+            }
+
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media(max-width:500px){
+
+            body{
+                padding:12px;
+            }
+
+            .container{
+
+                width:100%;
+
+                padding:35px 20px;
+
+                border-radius:20px;
+
+            }
+
+            .icon{
+
+                width:80px;
+                height:80px;
+
+                font-size:48px;
+
+                margin-bottom:18px;
+
+            }
+
+            h1{
+
+                font-size:26px;
+
+                line-height:1.3;
+
+                margin-bottom:15px;
+
+            }
+
+            p{
+
+                font-size:16px;
+
+                line-height:1.6;
+
+                margin:12px 0;
+
+            }
+
+            .home-button{
+
+                width:100%;
+
+                max-width:280px;
+
+                padding:13px 20px;
+
+                font-size:15px;
+
+            }
+
+        }
+
+
+        /* ================= VERY SMALL PHONES ================= */
+
+        @media(max-width:360px){
+
+            .container{
+
+                padding:30px 15px;
+
+            }
+
+            .icon{
+
+                width:70px;
+                height:70px;
+
+                font-size:42px;
+
+            }
+
+            h1{
+
+                font-size:23px;
+
+            }
+
+            p{
+
+                font-size:15px;
+
+            }
+
+            .home-button{
+
+                font-size:14px;
+
+            }
+
+        }
+
+    </style>
 
 </head>
 
@@ -167,41 +347,52 @@ a{
 <body>
 
 
+<!-- ================= THANK YOU CARD ================= -->
+
 <div class="container">
 
 
-<div class="icon">
-📩
-</div>
+    <!-- Icon -->
+
+    <div class="icon">
+        📩
+    </div>
 
 
-<h1>
-Thank You For Contacting Us!
-</h1>
+    <!-- Heading -->
+
+    <h1>
+        Thank You For Contacting Us!
+    </h1>
 
 
-<p>
-We appreciate your valuable time and message.
-</p>
+    <!-- Message -->
+
+    <p>
+        We appreciate your valuable time and message.
+    </p>
 
 
-<p>
-Our Foodie's Delight team will review your request and get back to you soon.
-</p>
+    <p>
+        Our Foodie's Delight team will review your request
+        and get back to you soon.
+    </p>
 
 
-<p>
-🍽️ We look forward to serving you!
-</p>
+    <p>
+        🍽️ We look forward to serving you!
+    </p>
 
 
-<a href="index.html">
+    <!-- Back Home -->
 
-<button>
-🏠 Back To Home
-</button>
+    <a
+        href="index.html"
+        class="home-button">
 
-</a>
+        🏠 Back To Home
+
+    </a>
 
 
 </div>

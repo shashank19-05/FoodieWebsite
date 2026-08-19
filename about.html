@@ -10,62 +10,71 @@
 
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 
-
 <style>
 
+/* =====================================================
+   GLOBAL
+===================================================== */
 
 *{
-
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Segoe UI',Arial,sans-serif;
-
 }
 
-
+html{
+    scroll-behavior:smooth;
+}
 
 body{
-
     background:#fff8f0;
-
     color:#333;
+    font-family:'Segoe UI',Arial,sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+}
 
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
 }
 
 
-
-/* ================= HEADER ================= */
-
+/* =====================================================
+   HEADER
+===================================================== */
 
 header{
 
-    background:linear-gradient(
-    45deg,
-    #ff6b35,
-    #ff9800
+    background:
+    linear-gradient(
+        45deg,
+        #ff6b35,
+        #ff9800
     );
 
     color:white;
 
     text-align:center;
 
-    padding:30px;
+    padding:30px 20px;
 
     box-shadow:
     0 5px 15px rgba(0,0,0,.2);
 
 }
 
-
-
 header h1{
 
     font-size:42px;
 
+    margin-bottom:5px;
+
 }
-
-
 
 header p{
 
@@ -74,37 +83,49 @@ header p{
 }
 
 
-
-/* ================= NAVIGATION ================= */
-
+/* =====================================================
+   NAVIGATION
+===================================================== */
 
 nav{
 
     background:#222;
 
-    padding:15px;
+    padding:15px 20px;
 
-    text-align:center;
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:8px 18px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
 
 }
-
-
 
 nav a{
 
     color:white;
 
-    text-decoration:none;
-
-    margin:12px;
-
     font-weight:bold;
 
     font-size:17px;
 
+    padding:7px 5px;
+
+    transition:.3s;
+
+    white-space:nowrap;
+
 }
-
-
 
 nav a:hover{
 
@@ -113,21 +134,28 @@ nav a:hover{
 }
 
 
-
-/* ================= MAIN ================= */
-
+/* =====================================================
+   MAIN
+===================================================== */
 
 main{
 
-    padding:20px;
+    width:100%;
+
+    padding:20px 0 40px;
 
 }
 
 
+/* =====================================================
+   CONTENT CARDS
+===================================================== */
 
 section article{
 
     width:85%;
+
+    max-width:1100px;
 
     margin:35px auto;
 
@@ -140,22 +168,17 @@ section article{
     text-align:center;
 
     box-shadow:
-
     0 8px 25px rgba(0,0,0,.15);
 
     transition:.3s;
 
 }
 
-
-
 section article:hover{
 
     transform:translateY(-5px);
 
 }
-
-
 
 
 article h2{
@@ -169,13 +192,15 @@ article h2{
 }
 
 
-
+/* =====================================================
+   IMAGES
+===================================================== */
 
 article img{
 
     width:450px;
 
-    max-width:90%;
+    max-width:100%;
 
     height:250px;
 
@@ -183,21 +208,17 @@ article img{
 
     border-radius:20px;
 
-    margin:20px;
+    margin:20px auto;
 
     transition:.4s;
 
 }
 
-
-
 article img:hover{
 
-    transform:scale(1.05);
+    transform:scale(1.03);
 
 }
-
-
 
 
 article p{
@@ -208,28 +229,40 @@ article p{
 
     color:#555;
 
-    margin:15px;
+    margin:15px auto;
+
+    max-width:900px;
 
 }
 
 
+/* =====================================================
+   CHEF TABLE
+===================================================== */
 
+.table-wrapper{
 
+    width:100%;
 
-/* ================= CHEF TABLE ================= */
+    overflow-x:auto;
 
+    margin-top:25px;
+
+    border-radius:10px;
+
+}
 
 table{
 
     width:90%;
 
-    margin:25px auto;
+    min-width:550px;
+
+    margin:auto;
 
     border-collapse:collapse;
 
 }
-
-
 
 th{
 
@@ -243,8 +276,6 @@ th{
 
 }
 
-
-
 td{
 
     padding:15px;
@@ -255,26 +286,24 @@ td{
 
 }
 
-
-
-tr:hover{
+tr:hover td{
 
     background:#fff0e6;
 
 }
 
 
-
-
-
-/* ================= ASIDE ================= */
-
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
 
 aside{
 
     width:85%;
 
-    margin:40px auto;
+    max-width:1100px;
+
+    margin:10px auto 50px;
 
     background:white;
 
@@ -283,12 +312,9 @@ aside{
     border-radius:20px;
 
     box-shadow:
-
     0 8px 25px rgba(0,0,0,.15);
 
 }
-
-
 
 aside h2{
 
@@ -302,21 +328,23 @@ aside h2{
 
 }
 
-
-
 aside ul{
 
     list-style:none;
 
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:12px;
+
 }
-
-
 
 aside li{
 
     background:#fff8f0;
 
-    margin:12px;
+    margin:0;
 
     padding:15px;
 
@@ -328,24 +356,20 @@ aside li{
 
 }
 
-
-
 aside li:hover{
 
     background:#ff6b35;
 
     color:white;
 
-    transform:translateX(10px);
+    transform:translateX(5px);
 
 }
 
 
-
-
-
-/* ================= FOOTER ================= */
-
+/* =====================================================
+   FOOTER
+===================================================== */
 
 footer{
 
@@ -355,19 +379,17 @@ footer{
 
     text-align:center;
 
-    padding:25px;
+    padding:30px 20px;
 
 }
-
-
 
 footer h2{
 
     color:#ff9800;
 
+    margin-bottom:15px;
+
 }
-
-
 
 footer p{
 
@@ -375,357 +397,678 @@ footer p{
 
 }
 
+footer hr{
 
+    border:0;
 
+    border-top:1px solid #555;
 
+    margin:20px auto;
 
-/* ================= MOBILE ================= */
-
-
-@media(max-width:700px){
-
-
-header h1{
-
-    font-size:30px;
+    max-width:700px;
 
 }
 
 
-nav a{
+/* =====================================================
+   TABLET
+===================================================== */
 
-    display:block;
+@media(max-width:900px){
 
-    margin:10px;
+    header h1{
+
+        font-size:36px;
+
+    }
+
+    header p{
+
+        font-size:18px;
+
+    }
+
+    nav{
+
+        gap:5px 12px;
+
+    }
+
+    nav a{
+
+        font-size:16px;
+
+    }
+
+    section article{
+
+        width:90%;
+
+        padding:25px;
+
+    }
+
+    article h2{
+
+        font-size:28px;
+
+    }
+
+    aside{
+
+        width:90%;
+
+    }
 
 }
 
 
-section article,
-aside{
+/* =====================================================
+   MOBILE
+===================================================== */
 
-    width:95%;
+@media(max-width:600px){
+
+    /* HEADER */
+
+    header{
+
+        padding:22px 12px;
+
+    }
+
+    header h1{
+
+        font-size:30px;
+
+        line-height:1.3;
+
+    }
+
+    header p{
+
+        font-size:16px;
+
+        line-height:1.5;
+
+    }
+
+
+    /* NAVIGATION */
+
+    nav{
+
+        padding:12px 8px;
+
+        gap:5px 8px;
+
+        position:relative;
+
+    }
+
+    nav a{
+
+        font-size:14px;
+
+        padding:6px 5px;
+
+    }
+
+
+    /* MAIN */
+
+    main{
+
+        padding:10px 0 30px;
+
+    }
+
+
+    /* CARDS */
+
+    section article{
+
+        width:94%;
+
+        margin:25px auto;
+
+        padding:20px 15px;
+
+        border-radius:15px;
+
+    }
+
+    article h2{
+
+        font-size:25px;
+
+        line-height:1.3;
+
+    }
+
+
+    /* IMAGES */
+
+    article img{
+
+        width:100%;
+
+        height:220px;
+
+        margin:15px auto;
+
+        border-radius:15px;
+
+    }
+
+
+    /* TEXT */
+
+    article p{
+
+        font-size:16px;
+
+        line-height:1.7;
+
+        margin:12px auto;
+
+    }
+
+
+    /* CHEF TABLE */
+
+    .table-wrapper{
+
+        overflow-x:auto;
+
+        -webkit-overflow-scrolling:touch;
+
+    }
+
+    table{
+
+        min-width:500px;
+
+        font-size:14px;
+
+    }
+
+    th{
+
+        padding:12px 8px;
+
+        font-size:15px;
+
+    }
+
+    td{
+
+        padding:12px 8px;
+
+    }
+
+
+    /* WHY CHOOSE US */
+
+    aside{
+
+        width:94%;
+
+        padding:20px 15px;
+
+        margin-bottom:35px;
+
+        border-radius:15px;
+
+    }
+
+    aside h2{
+
+        font-size:25px;
+
+    }
+
+    aside ul{
+
+        grid-template-columns:1fr;
+
+        gap:10px;
+
+    }
+
+    aside li{
+
+        font-size:16px;
+
+        padding:13px;
+
+    }
+
+
+    /* FOOTER */
+
+    footer{
+
+        padding:25px 15px;
+
+    }
+
+    footer h2{
+
+        font-size:25px;
+
+    }
+
+    footer p{
+
+        font-size:14px;
+
+        line-height:1.7;
+
+        margin:6px;
+
+    }
 
 }
 
 
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
 
-article img{
+@media(max-width:380px){
 
-    width:100%;
+    header h1{
+
+        font-size:26px;
+
+    }
+
+    header p{
+
+        font-size:14px;
+
+    }
+
+    nav{
+
+        gap:4px 6px;
+
+    }
+
+    nav a{
+
+        font-size:13px;
+
+    }
+
+    section article{
+
+        width:95%;
+
+        padding:18px 12px;
+
+    }
+
+    article h2{
+
+        font-size:23px;
+
+    }
+
+    article img{
+
+        height:190px;
+
+    }
+
+    article p{
+
+        font-size:15px;
+
+    }
+
+    aside{
+
+        width:95%;
+
+    }
+
+    aside li{
+
+        font-size:15px;
+
+    }
 
 }
-
-
-
-table{
-
-    font-size:14px;
-
-}
-
-
-}
-
-
 
 </style>
 
-
 </head>
-
 
 
 <body>
 
 
-
-<!-- ================= HEADER ================= -->
-
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
 <header>
 
+    <h1>
+        🍽️ Foodie's Delight
+    </h1>
 
-<h1>
-🍽️ Foodie's Delight
-</h1>
-
-
-<p>
-<strong>Serving Happiness One Plate at a Time</strong>
-</p>
-
+    <p>
+        <strong>Serving Happiness One Plate at a Time</strong>
+    </p>
 
 </header>
 
 
-
-
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
 
 <nav>
 
+    <a href="index.html">
+        🏠 Home
+    </a>
 
-<a href="index.html">🏠 Home</a>
+    <a href="menu.html">
+        🍔 Menu
+    </a>
 
-<a href="menu.html">🍔 Menu</a>
+    <a href="menu.html#order">
+        🛒 Order Now
+    </a>
 
-<a href="about.html">👨‍🍳 About Us</a>
+    <a href="about.html">
+        👨‍🍳 About Us
+    </a>
 
-<a href="gallery.html">🖼️ Gallery</a>
+    <a href="gallery.html">
+        🖼️ Gallery
+    </a>
 
-<a href="review.html">💬 Reviews</a>
+    <a href="review.html">
+        💬 Reviews
+    </a>
 
-<a href="contact.html">📞 Contact</a>
-
+    <a href="contact.html">
+        📞 Contact
+    </a>
 
 </nav>
 
 
-
-
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
 
 <main>
 
 
+    <!-- COMPANY STORY -->
 
-<section>
+    <section>
 
-<article>
+        <article>
 
+            <h2>
+                📖 Our Company Story
+            </h2>
 
-<h2>
-📖 Our Company Story
-</h2>
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600"
+                alt="Foodie's Delight Restaurant"
+            >
 
+            <p>
+                Foodie's Delight began with a simple dream—
+                to serve delicious, fresh, and affordable food
+                that brings people together.
+            </p>
 
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600"
-alt="Restaurant">
+            <p>
+                Every recipe is prepared using quality ingredients
+                and passion, making every meal a memorable experience.
+            </p>
 
+        </article>
 
-<p>
+    </section>
 
-Foodie's Delight began with a simple dream—to serve delicious,
-fresh, and affordable food that brings people together.
 
-</p>
+    <!-- MISSION -->
 
+    <section>
 
-<p>
+        <article>
 
-Every recipe is prepared using quality ingredients and passion,
-making every meal a memorable experience.
+            <h2>
+                🎯 Our Mission
+            </h2>
 
-</p>
+            <img
+                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600"
+                alt="Chef preparing food"
+            >
 
+            <p>
+                Our mission is to provide delicious, hygienic,
+                and affordable food with exceptional customer service.
+            </p>
 
-</article>
+        </article>
 
-</section>
+    </section>
 
 
+    <!-- VISION -->
 
+    <section>
 
-<section>
+        <article>
 
-<article>
+            <h2>
+                🌍 Our Vision
+            </h2>
 
+            <img
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600"
+                alt="Restaurant dining area"
+            >
 
-<h2>
-🎯 Our Mission
-</h2>
+            <p>
+                We aim to become the most loved restaurant brand
+                by serving high-quality meals and creating smiles.
+            </p>
 
+        </article>
 
-<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600"
-alt="Mission">
+    </section>
 
 
-<p>
+    <!-- CHEF TEAM -->
 
-Our mission is to provide delicious, hygienic, and affordable food
-with exceptional customer service.
+    <section>
 
-</p>
+        <article>
 
+            <h2>
+                👨‍🍳 Meet Our Chef Team
+            </h2>
 
-</article>
+            <div class="table-wrapper">
 
-</section>
+                <table>
 
+                    <thead>
 
+                        <tr>
 
+                            <th>
+                                Chef
+                            </th>
 
+                            <th>
+                                Speciality
+                            </th>
 
-<section>
+                            <th>
+                                Experience
+                            </th>
 
-<article>
+                        </tr>
 
+                    </thead>
 
-<h2>
-🌍 Our Vision
-</h2>
+                    <tbody>
 
+                        <tr>
 
-<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600"
-alt="Vision">
+                            <td>
+                                👨‍🍳 Chef Rahul
+                            </td>
 
+                            <td>
+                                Italian Cuisine
+                            </td>
 
-<p>
+                            <td>
+                                12 Years
+                            </td>
 
-We aim to become the most loved restaurant brand by serving
-high-quality meals and creating smiles.
+                        </tr>
 
-</p>
 
+                        <tr>
 
-</article>
+                            <td>
+                                👩‍🍳 Chef Priya
+                            </td>
 
-</section>
+                            <td>
+                                Desserts & Bakery
+                            </td>
 
+                            <td>
+                                10 Years
+                            </td>
 
+                        </tr>
 
 
+                        <tr>
 
-<section>
+                            <td>
+                                👨‍🍳 Chef Arjun
+                            </td>
 
-<article>
+                            <td>
+                                Fast Food
+                            </td>
 
+                            <td>
+                                8 Years
+                            </td>
 
-<h2>
-👨‍🍳 Meet Our Chef Team
-</h2>
+                        </tr>
 
+                    </tbody>
 
-<table>
+                </table>
 
+            </div>
 
-<tr>
+        </article>
 
-<th>Chef</th>
-
-<th>Speciality</th>
-
-<th>Experience</th>
-
-</tr>
-
-
-<tr>
-
-<td>👨‍🍳 Chef Rahul</td>
-
-<td>Italian Cuisine</td>
-
-<td>12 Years</td>
-
-</tr>
-
-
-<tr>
-
-<td>👩‍🍳 Chef Priya</td>
-
-<td>Desserts & Bakery</td>
-
-<td>10 Years</td>
-
-</tr>
-
-
-<tr>
-
-<td>👨‍🍳 Chef Arjun</td>
-
-<td>Fast Food</td>
-
-<td>8 Years</td>
-
-</tr>
-
-
-</table>
-
-
-</article>
-
-</section>
-
+    </section>
 
 </main>
 
 
-
-
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
 
 <aside>
 
+    <h2>
+        ⭐ Why Choose Us?
+    </h2>
 
-<h2>
-⭐ Why Choose Us?
-</h2>
+    <ul>
 
+        <li>
+            ✅ Fresh & Premium Ingredients
+        </li>
 
-<ul>
+        <li>
+            👨‍🍳 Experienced Professional Chefs
+        </li>
 
+        <li>
+            🚚 Fast Home Delivery
+        </li>
 
-<li>✅ Fresh & Premium Ingredients</li>
+        <li>
+            💯 100% Hygienic Kitchen
+        </li>
 
-<li>👨‍🍳 Experienced Professional Chefs</li>
+        <li>
+            😊 Friendly Customer Service
+        </li>
 
-<li>🚚 Fast Home Delivery</li>
+        <li>
+            💰 Affordable Prices
+        </li>
 
-<li>💯 100% Hygienic Kitchen</li>
+        <li>
+            🎉 Exciting Weekly Offers
+        </li>
 
-<li>😊 Friendly Customer Service</li>
+        <li>
+            ❤️ Loved by Thousands of Customers
+        </li>
 
-<li>💰 Affordable Prices</li>
-
-<li>🎉 Exciting Weekly Offers</li>
-
-<li>❤️ Loved by Thousands of Customers</li>
-
-
-</ul>
-
+    </ul>
 
 </aside>
 
 
-
-
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
 <footer>
 
+    <h2>
+        📞 Contact Us
+    </h2>
 
-<h2>
-📞 Contact Us
-</h2>
+    <p>
+        📍 Foodie's Delight, Bengaluru, India
+    </p>
 
+    <p>
+        📞 +91 98765 43210
+    </p>
 
-<p>
-📍 Foodie's Delight, Bengaluru, India
-</p>
+    <p>
+        📧 foodiesdelight@email.com
+    </p>
 
+    <hr>
 
-<p>
-📞 +91 98765 43210
-</p>
-
-
-<p>
-📧 foodiesdelight@email.com
-</p>
-
-
-<hr>
-
-
-<p>
-© 2026 Foodie's Delight. All Rights Reserved.
-</p>
-
+    <p>
+        © 2026 Foodie's Delight. All Rights Reserved.
+    </p>
 
 </footer>
-
 
 
 </body>

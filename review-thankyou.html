@@ -3,251 +3,404 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Thank You For Review | Foodie's Delight</title>
+    <title>Thank You For Review | Foodie's Delight</title>
 
-<link rel="icon" href="favicon.jpg" type="image/jpeg">
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
 
 
-<style>
+    <style>
 
-/* Reset */
+        /* ================= GLOBAL ================= */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Segoe UI', Arial, sans-serif;
-}
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', Arial, sans-serif;
+        }
 
+        html{
+            scroll-behavior:smooth;
+        }
 
-/* Background */
+        body{
 
-body{
+            min-height:100vh;
 
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
 
-    background:
-    linear-gradient(
-    rgba(255,107,53,0.7),
-    rgba(255,193,7,0.5)
-    ),
-    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200");
+            padding:20px;
 
-    background-size:cover;
-    background-position:center;
+            background:
+                linear-gradient(
+                    rgba(255,107,53,0.7),
+                    rgba(255,193,7,0.5)
+                ),
+                url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200");
 
-}
+            background-size:cover;
 
+            background-position:center;
 
-/* Main Card */
+            background-attachment:fixed;
 
-.box{
+            overflow-x:hidden;
 
-    width:90%;
-    max-width:650px;
+        }
 
-    background:white;
 
-    padding:45px 35px;
+        /* ================= MAIN CARD ================= */
 
-    text-align:center;
+        .box{
 
-    border-radius:25px;
+            width:100%;
 
-    box-shadow:
-    0 15px 40px rgba(0,0,0,0.3);
+            max-width:650px;
 
-    animation:show 1s ease;
+            background:white;
 
-}
+            padding:45px 35px;
 
+            text-align:center;
 
-/* Animation */
+            border-radius:25px;
 
-@keyframes show{
+            box-shadow:
+                0 15px 40px rgba(0,0,0,0.3);
 
-    from{
-        opacity:0;
-        transform:translateY(50px);
-    }
+            animation:show 1s ease;
 
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
+        }
 
-}
 
+        /* ================= ANIMATION ================= */
 
+        @keyframes show{
 
-/* Heart Icon */
+            from{
+                opacity:0;
+                transform:translateY(50px);
+            }
 
-.icon{
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
 
-    width:100px;
-    height:100px;
+        }
 
-    margin:auto;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+        /* ================= HEART ICON ================= */
 
-    background:#fff0e8;
+        .icon{
 
-    border-radius:50%;
+            width:100px;
+            height:100px;
 
-    font-size:55px;
+            margin:0 auto;
 
-    animation:pulse 1.5s infinite;
+            display:flex;
 
-}
+            justify-content:center;
+            align-items:center;
 
+            background:#fff0e8;
 
+            border-radius:50%;
 
-@keyframes pulse{
+            font-size:55px;
 
-    50%{
-        transform:scale(1.1);
-    }
+            animation:pulse 1.5s infinite;
 
-}
+        }
 
 
+        @keyframes pulse{
 
-/* Heading */
+            0%{
+                transform:scale(1);
+            }
 
-h1{
+            50%{
+                transform:scale(1.1);
+            }
 
-    margin:25px 0 15px;
+            100%{
+                transform:scale(1);
+            }
 
-    color:#ff6b35;
+        }
 
-    font-size:35px;
 
-}
+        /* ================= HEADING ================= */
 
+        h1{
 
-/* Paragraph */
+            margin:25px 0 15px;
 
-p{
+            color:#ff6b35;
 
-    color:#555;
+            font-size:35px;
 
-    font-size:18px;
+            line-height:1.3;
 
-    line-height:1.7;
+        }
 
-    margin:15px 0;
 
-}
+        /* ================= PARAGRAPHS ================= */
 
+        p{
 
-/* Highlight */
+            color:#555;
 
-b{
+            font-size:18px;
 
-    color:#ff6b35;
+            line-height:1.7;
 
-}
+            margin:15px 0;
 
+        }
 
 
-/* Buttons */
+        /* ================= HIGHLIGHT ================= */
 
-.buttons{
+        b{
 
-    margin-top:30px;
+            color:#ff6b35;
 
-}
+        }
 
 
+        /* ================= BUTTON CONTAINER ================= */
 
-button{
+        .buttons{
 
-    background:linear-gradient(
-    45deg,
-    #ff6b35,
-    #ff9800
-    );
+            margin-top:30px;
 
-    color:white;
+            display:flex;
 
-    border:none;
+            justify-content:center;
 
-    padding:14px 25px;
+            align-items:center;
 
-    margin:8px;
+            flex-wrap:wrap;
 
-    border-radius:30px;
+            gap:10px;
 
-    font-size:16px;
+        }
 
-    font-weight:bold;
 
-    cursor:pointer;
+        /* ================= BUTTONS ================= */
 
-    transition:.3s;
+        .button{
 
-}
+            display:inline-block;
 
+            background:
+                linear-gradient(
+                    45deg,
+                    #ff6b35,
+                    #ff9800
+                );
 
+            color:white;
 
-button:hover{
+            padding:14px 25px;
 
-    transform:translateY(-5px);
+            border-radius:30px;
 
-    box-shadow:
-    0 8px 20px rgba(255,107,53,.4);
+            font-size:16px;
 
-}
+            font-weight:bold;
 
+            text-decoration:none;
 
+            transition:.3s;
 
-/* Link */
+        }
 
-a{
 
-    text-decoration:none;
+        .button:hover{
 
-}
+            transform:translateY(-5px);
 
+            box-shadow:
+                0 8px 20px rgba(255,107,53,.4);
 
-/* Mobile */
+        }
 
-@media(max-width:600px){
 
-    h1{
+        /* ================= TABLET ================= */
 
-        font-size:28px;
+        @media(max-width:700px){
 
-    }
+            body{
+                padding:15px;
+            }
 
+            .box{
 
-    p{
+                padding:40px 25px;
 
-        font-size:16px;
+                border-radius:22px;
 
-    }
+            }
 
+            .icon{
 
-    button{
+                width:90px;
+                height:90px;
 
-        width:90%;
+                font-size:50px;
 
-    }
+            }
 
-}
+            h1{
 
+                font-size:30px;
 
-</style>
+            }
 
+            p{
+
+                font-size:17px;
+
+            }
+
+            .buttons{
+
+                flex-direction:column;
+
+            }
+
+            .button{
+
+                width:90%;
+
+                max-width:300px;
+
+            }
+
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media(max-width:500px){
+
+            body{
+
+                padding:12px;
+
+            }
+
+            .box{
+
+                width:100%;
+
+                padding:35px 20px;
+
+                border-radius:20px;
+
+            }
+
+            .icon{
+
+                width:80px;
+                height:80px;
+
+                font-size:45px;
+
+            }
+
+            h1{
+
+                font-size:26px;
+
+                line-height:1.3;
+
+                margin:20px 0 15px;
+
+            }
+
+            p{
+
+                font-size:16px;
+
+                line-height:1.6;
+
+                margin:12px 0;
+
+            }
+
+            .buttons{
+
+                margin-top:25px;
+
+                gap:8px;
+
+            }
+
+            .button{
+
+                width:100%;
+
+                max-width:none;
+
+                padding:13px 18px;
+
+                font-size:15px;
+
+            }
+
+        }
+
+
+        /* ================= VERY SMALL PHONES ================= */
+
+        @media(max-width:360px){
+
+            .box{
+
+                padding:30px 15px;
+
+            }
+
+            .icon{
+
+                width:70px;
+                height:70px;
+
+                font-size:40px;
+
+            }
+
+            h1{
+
+                font-size:23px;
+
+            }
+
+            p{
+
+                font-size:15px;
+
+            }
+
+            .button{
+
+                font-size:14px;
+
+            }
+
+        }
+
+    </style>
 
 </head>
 
@@ -255,59 +408,69 @@ a{
 <body>
 
 
+<!-- ================= THANK YOU CARD ================= -->
+
 <div class="box">
 
 
-<div class="icon">
-❤️
-</div>
+    <!-- Heart -->
+
+    <div class="icon">
+        ❤️
+    </div>
 
 
-<h1>
-Thank You For Your Review!
-</h1>
+    <!-- Heading -->
+
+    <h1>
+        Thank You For Your Review!
+    </h1>
 
 
-<p>
-We truly appreciate your valuable time and effort in sharing your experience with us.
-</p>
+    <!-- Message -->
+
+    <p>
+        We truly appreciate your valuable time and effort
+        in sharing your experience with us.
+    </p>
 
 
-<p>
-Your feedback helps 
-<b>Foodie's Delight</b>
-improve our food quality and customer service.
-</p>
+    <p>
+        Your feedback helps
+        <b>Foodie's Delight</b>
+        improve our food quality and customer service.
+    </p>
 
 
-<p>
-⭐ We are happy to have customers like you!
-</p>
+    <p>
+        ⭐ We are happy to have customers like you!
+    </p>
 
 
+    <!-- Buttons -->
 
-<div class="buttons">
-
-
-<a href="index.html">
-
-<button>
-🏠 Back To Home
-</button>
-
-</a>
+    <div class="buttons">
 
 
-<a href="review.html">
+        <a
+            href="index.html"
+            class="button">
 
-<button>
-💬 Write Another Review
-</button>
+            🏠 Back To Home
 
-</a>
+        </a>
 
 
-</div>
+        <a
+            href="review.html"
+            class="button">
+
+            💬 Write Another Review
+
+        </a>
+
+
+    </div>
 
 
 </div>

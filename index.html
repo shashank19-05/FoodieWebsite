@@ -2,17 +2,21 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Foodie's Delight | Luxury Restaurant</title>
 
-    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+    <link rel="icon" href="dish.png" type="image/jpeg">
 
     <meta name="description"
         content="Welcome to Foodie's Delight - Fresh Ingredients, Luxury Dining, Fast Delivery">
 
     <style>
+
+        /* ================= GLOBAL ================= */
+
         *{
             margin:0;
             padding:0;
@@ -25,6 +29,7 @@
             background:#111;
             color:white;
             line-height:1.6;
+            overflow-x:hidden;
         }
 
         a{
@@ -36,241 +41,636 @@
             display:block;
         }
 
-        /* Header */
+
+        /* ================= HEADER ================= */
 
         header{
-            background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
-            url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600");
+            background:
+                linear-gradient(
+                    rgba(0,0,0,.75),
+                    rgba(0,0,0,.75)
+                ),
+                url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600");
+
             background-size:cover;
             background-position:center;
-            height:100vh;
+
+            min-height:100vh;
+
             display:flex;
             flex-direction:column;
         }
 
-        /* Navigation */
+
+        /* ================= NAVIGATION ================= */
 
         nav{
             display:flex;
             justify-content:space-between;
             align-items:center;
+
+            gap:30px;
+
             padding:20px 8%;
+
             background:rgba(0,0,0,.5);
+
             backdrop-filter:blur(8px);
+
             position:sticky;
             top:0;
+
+            z-index:1000;
         }
+
 
         .logo{
             font-size:34px;
             font-weight:bold;
+
             color:#FFD700;
+
             letter-spacing:2px;
+
+            white-space:nowrap;
         }
 
-        nav ul{
+
+        .nav-links{
             display:flex;
-            list-style:none;
+
+            align-items:center;
+            justify-content:center;
+
+            flex-wrap:wrap;
+
+            gap:22px;
         }
 
-        nav ul li{
-            margin-left:30px;
-        }
 
-        nav ul li a{
+        .nav-links a{
             color:white;
-            font-size:18px;
+
+            font-size:17px;
+
+            font-weight:bold;
+
             transition:.3s;
+
+            white-space:nowrap;
         }
 
-        nav ul li a:hover{
+
+        .nav-links a:hover{
             color:#FFD700;
         }
 
-        /* Hero */
+
+        /* ================= HERO ================= */
 
         .hero{
             flex:1;
+
             display:flex;
+
             justify-content:center;
             align-items:center;
+
             text-align:center;
+
             padding:20px;
         }
 
+
         .hero-content{
+            width:100%;
             max-width:850px;
         }
 
+
         .hero h1{
             font-size:65px;
+
             color:#FFD700;
+
             margin-bottom:20px;
         }
 
+
         .hero p{
             font-size:22px;
+
             margin-bottom:40px;
         }
 
+
+        /* ================= BUTTONS ================= */
+
         .btn{
             display:inline-block;
+
             padding:15px 35px;
+
             margin:10px;
+
             background:#FFD700;
+
             color:black;
+
             font-weight:bold;
+
             border-radius:40px;
+
             transition:.3s;
         }
 
+
         .btn:hover{
             background:white;
+
             transform:translateY(-5px);
         }
 
-        /* Main */
+
+        /* ================= MAIN ================= */
 
         main{
             width:90%;
+
+            max-width:1400px;
+
             margin:auto;
+
             padding:70px 0;
         }
+
 
         section{
             margin-bottom:70px;
         }
 
+
         h2{
             color:#FFD700;
+
             text-align:center;
+
             font-size:40px;
+
             margin-bottom:30px;
         }
 
-        /* Featured Foods */
+
+        /* ================= FEATURED FOODS ================= */
 
         .food-container{
-            display:flex;
-            justify-content:space-between;
-            flex-wrap:wrap;
+            display:grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
             gap:25px;
         }
 
+
         .food-card{
-            width:31%;
             background:#1d1d1d;
+
             border-radius:15px;
+
             overflow:hidden;
-            box-shadow:0 0 20px rgba(255,215,0,.25);
+
+            box-shadow:
+                0 0 20px rgba(255,215,0,.25);
+
             transition:.4s;
         }
 
+
         .food-card:hover{
             transform:translateY(-10px);
-            box-shadow:0 0 30px gold;
+
+            box-shadow:
+                0 0 30px gold;
         }
+
 
         .food-card img{
             height:240px;
+
             width:100%;
+
             object-fit:cover;
         }
+
 
         .food-content{
             padding:20px;
         }
 
+
         .food-content h3{
             color:#FFD700;
+
             margin-bottom:10px;
         }
 
+
         .price{
             color:#ff5a5a;
+
             font-size:24px;
+
             font-weight:bold;
+
             margin-top:15px;
         }
 
-        /* Today's Special */
+
+        /* ================= TODAY'S SPECIAL ================= */
 
         .special{
             display:flex;
+
             gap:40px;
+
             align-items:center;
-            flex-wrap:wrap;
+
             background:#1b1b1b;
+
             padding:30px;
+
             border-radius:20px;
-            box-shadow:0 0 20px rgba(255,215,0,.25);
+
+            box-shadow:
+                0 0 20px rgba(255,215,0,.25);
         }
+
 
         .special img{
             width:420px;
+
+            max-width:100%;
+
             border-radius:15px;
         }
 
+
         .special-text{
             flex:1;
+
+            min-width:0;
         }
+
 
         .special-text h3{
             color:#FFD700;
+
             font-size:35px;
+
             margin-bottom:20px;
         }
+
 
         .special-text p{
             font-size:18px;
         }
 
+
         .offer-price{
             color:#ff4d4d;
+
             font-size:38px;
+
             margin-top:20px;
+
             font-weight:bold;
         }
 
-        @media(max-width:900px){
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background:#000;
+
+            color:white;
+
+            padding:50px 20px;
+
+            text-align:center;
+
+            border-top:3px solid gold;
+        }
+
+
+        footer h2{
+            color:#FFD700;
+        }
+
+
+        footer p{
+            margin:8px 0;
+        }
+
+
+        /* ================= TABLET ================= */
+
+        @media(max-width:1000px){
 
             nav{
                 flex-direction:column;
+
+                padding:18px 5%;
+
+                gap:15px;
             }
 
-            nav ul{
-                flex-direction:column;
-                margin-top:20px;
-                text-align:center;
+
+            .nav-links{
+                width:100%;
+
+                gap:10px 18px;
             }
 
-            nav ul li{
-                margin:10px 0;
+
+            .food-container{
+                grid-template-columns:
+                    repeat(2, 1fr);
             }
+
 
             .hero h1{
-                font-size:42px;
+                font-size:50px;
             }
 
-            .food-card{
-                width:100%;
+
+            .hero p{
+                font-size:20px;
             }
+
 
             .special{
                 flex-direction:column;
+
+                text-align:center;
             }
+
+
+            .special img{
+                width:100%;
+
+                max-width:600px;
+            }
+
+
+            .special-text{
+                width:100%;
+            }
+
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media(max-width:600px){
+
+            /* Navigation */
+
+            nav{
+                padding:15px 10px;
+
+                gap:12px;
+            }
+
+
+            .logo{
+                font-size:25px;
+
+                text-align:center;
+
+                white-space:normal;
+            }
+
+
+            .nav-links{
+                gap:8px 12px;
+
+                width:100%;
+            }
+
+
+            .nav-links a{
+                font-size:14px;
+            }
+
+
+            /* Hero */
+
+            header{
+                min-height:100vh;
+            }
+
+
+            .hero{
+                padding:25px 15px;
+            }
+
+
+            .hero h1{
+                font-size:36px;
+
+                line-height:1.2;
+            }
+
+
+            .hero p{
+                font-size:17px;
+
+                line-height:1.5;
+
+                margin-bottom:25px;
+            }
+
+
+            /* Buttons */
+
+            .btn{
+                display:block;
+
+                width:90%;
+
+                max-width:300px;
+
+                margin:10px auto;
+
+                padding:13px 20px;
+            }
+
+
+            /* Main */
+
+            main{
+                width:94%;
+
+                padding:50px 0;
+            }
+
+
+            h2{
+                font-size:30px;
+
+                margin-bottom:25px;
+            }
+
+
+            section{
+                margin-bottom:50px;
+            }
+
+
+            /* Food cards */
+
+            .food-container{
+                grid-template-columns:1fr;
+
+                gap:20px;
+            }
+
+
+            .food-card img{
+                height:220px;
+            }
+
+
+            .food-content{
+                padding:18px;
+            }
+
+
+            .food-content h3{
+                font-size:21px;
+            }
+
+
+            .food-content p{
+                font-size:15px;
+            }
+
+
+            .price{
+                font-size:22px;
+            }
+
+
+            /* Special */
+
+            .special{
+                padding:20px;
+
+                gap:20px;
+            }
+
 
             .special img{
                 width:100%;
             }
+
+
+            .special-text h3{
+                font-size:27px;
+            }
+
+
+            .special-text p{
+                font-size:16px;
+            }
+
+
+            .offer-price{
+                font-size:32px;
+            }
+
+
+            /* Footer */
+
+            footer{
+                padding:35px 15px;
+            }
+
+
+            footer p{
+                font-size:14px;
+
+                line-height:1.7;
+            }
+
+        }
+
+
+        /* ================= VERY SMALL PHONES ================= */
+
+        @media(max-width:380px){
+
+            .logo{
+                font-size:22px;
+            }
+
+
+            .nav-links{
+                gap:7px 9px;
+            }
+
+
+            .nav-links a{
+                font-size:13px;
+            }
+
+
+            .hero h1{
+                font-size:31px;
+            }
+
+
+            .hero p{
+                font-size:15px;
+            }
+
+
+            h2{
+                font-size:27px;
+            }
+
+
+            .food-card img{
+                height:200px;
+            }
+
+
+            .special-text h3{
+                font-size:24px;
+            }
+
+
+            .offer-price{
+                font-size:28px;
+            }
+
         }
 
     </style>
+
 </head>
+
 
 <body>
 
+
+<!-- ================= HEADER ================= -->
+
 <header>
+
+
+    <!-- ================= NAVIGATION ================= -->
 
     <nav>
 
@@ -278,37 +678,67 @@
             🍽️ Foodie's Delight
         </div>
 
-        <ul>
-            <a href="index.html">🏠 Home</a>
 
-<a href="menu.html">🍔 Menu</a>
+        <div class="nav-links">
 
-<a href="menu.html#order">🛒 Order Now</a>
+            <a href="index.html">
+                🏠 Home
+            </a>
 
-<a href="about.html">👨‍🍳 About Us</a>
+            <a href="menu.html">
+                🍔 Menu
+            </a>
 
-<a href="gallery.html">🖼️ Gallery</a>
+            <a href="menu.html#order">
+                🛒 Order Now
+            </a>
 
-<a href="review.html">💬 Reviews</a>
+            <a href="about.html">
+                👨‍🍳 About Us
+            </a>
 
-<a href="contact.html">📞 Contact</a>
-        </ul>
+            <a href="gallery.html">
+                🖼️ Gallery
+            </a>
+
+            <a href="review.html">
+                💬 Reviews
+            </a>
+
+            <a href="contact.html">
+                📞 Contact
+            </a>
+
+        </div>
 
     </nav>
+
+
+    <!-- ================= HERO ================= -->
 
     <div class="hero" id="home">
 
         <div class="hero-content">
 
-            <h1>Luxury Dining Experience</h1>
+            <h1>
+                Luxury Dining Experience
+            </h1>
+
 
             <p>
-                Fresh Ingredients • Premium Quality • World-Class Taste • Fast Delivery
+                Fresh Ingredients • Premium Quality •
+                World-Class Taste • Fast Delivery
             </p>
 
-            <a href="#featured" class="btn">Explore Menu</a>
 
-            <a href="#offers" class="btn">Today's Offers</a>
+            <a href="#featured" class="btn">
+                Explore Menu
+            </a>
+
+
+            <a href="#offers" class="btn">
+                Today's Offers
+            </a>
 
         </div>
 
@@ -316,203 +746,279 @@
 
 </header>
 
+
+<!-- ================= MAIN ================= -->
+
 <main>
-        <!-- ================= FEATURED FOODS ================= -->
+
+
+    <!-- ================= FEATURED FOODS ================= -->
 
     <section id="featured">
 
-        <h2>🍴 Featured Foods</h2>
+        <h2>
+            🍴 Featured Foods
+        </h2>
+
 
         <div class="food-container">
 
+
             <div class="food-card">
-                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
-                    alt="Pizza">
+
+                <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
+                    alt="Cheese Burst Pizza"
+                >
+
 
                 <div class="food-content">
 
-                    <h3>Cheese Burst Pizza</h3>
+                    <h3>
+                        Cheese Burst Pizza
+                    </h3>
+
 
                     <p>
                         Fresh mozzarella cheese, olives,
                         capsicum, mushrooms and premium herbs.
                     </p>
 
-                    <p class="price">₹299</p>
+
+                    <p class="price">
+                        ₹299
+                    </p>
 
                 </div>
 
             </div>
 
+
+
             <div class="food-card">
 
-                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
-                    alt="Burger">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+                    alt="Classic Burger"
+                >
+
 
                 <div class="food-content">
 
-                    <h3>Classic Burger</h3>
+                    <h3>
+                        Classic Burger
+                    </h3>
+
 
                     <p>
                         Double grilled patty with crispy fries,
                         cheese and fresh vegetables.
                     </p>
 
-                    <p class="price">₹199</p>
+
+                    <p class="price">
+                        ₹199
+                    </p>
 
                 </div>
 
             </div>
 
+
+
             <div class="food-card">
 
-                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
-                    alt="Pasta">
+                <img
+                    src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
+                    alt="Italian White Sauce Pasta"
+                >
+
 
                 <div class="food-content">
 
-                    <h3>Italian White Sauce Pasta</h3>
+                    <h3>
+                        Italian White Sauce Pasta
+                    </h3>
+
 
                     <p>
                         Creamy pasta prepared using authentic
                         Italian herbs and fresh vegetables.
                     </p>
 
-                    <p class="price">₹249</p>
+
+                    <p class="price">
+                        ₹249
+                    </p>
 
                 </div>
 
             </div>
 
+
         </div>
 
     </section>
+
+
 
     <!-- ================= TODAY'S SPECIAL ================= -->
 
     <section id="special">
 
-        <h2>⭐ Today's Special</h2>
+        <h2>
+            ⭐ Today's Special
+        </h2>
+
 
         <div class="special">
 
-            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=900"
-                alt="Special Meal">
+
+            <img
+                src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=900"
+                alt="Royal Chicken Feast"
+            >
+
 
             <div class="special-text">
 
-                <h3>🔥 Royal Chicken Feast</h3>
+                <h3>
+                    🔥 Royal Chicken Feast
+                </h3>
+
 
                 <p>
-
                     Enjoy our premium chef's special meal that
                     includes crispy chicken, spicy wings,
                     garlic bread, french fries,
                     soft drink and chocolate dessert.
-
                 </p>
+
 
                 <br>
 
-                <p>
 
+                <p>
                     Prepared with fresh ingredients and served
                     hot for the perfect dining experience.
-
                 </p>
 
+
                 <div class="offer-price">
-
                     Only ₹399
-
                 </div>
 
             </div>
 
+
         </div>
 
     </section>
+
+
 
     <!-- ================= CUSTOMER REVIEWS ================= -->
 
     <section id="reviews">
 
-        <h2>💬 Happy Customers</h2>
+        <h2>
+            💬 Happy Customers
+        </h2>
+
 
         <div class="food-container">
+
 
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>⭐⭐⭐⭐⭐ Rahul Sharma</h3>
+                    <h3>
+                        ⭐⭐⭐⭐⭐ Rahul Sharma
+                    </h3>
+
 
                     <p>
-
                         "Absolutely amazing!
                         The pizza was hot,
                         fresh and incredibly delicious.
                         Delivery was also very quick."
-
                     </p>
 
                 </div>
 
             </div>
 
+
+
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>⭐⭐⭐⭐⭐ Priya Patel</h3>
+                    <h3>
+                        ⭐⭐⭐⭐⭐ Priya Patel
+                    </h3>
+
 
                     <p>
-
                         "Loved the pasta and desserts.
                         Beautiful presentation,
                         premium quality and worth every rupee."
-
                     </p>
 
                 </div>
 
             </div>
 
+
+
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>⭐⭐⭐⭐⭐ Arjun Kumar</h3>
+                    <h3>
+                        ⭐⭐⭐⭐⭐ Arjun Kumar
+                    </h3>
+
 
                     <p>
-
                         "One of the best restaurants
                         I've ever ordered from.
                         Great taste, affordable prices
                         and excellent service."
-
                     </p>
 
                 </div>
 
             </div>
 
+
         </div>
 
     </section>
-        <!-- ================= SPECIAL OFFERS ================= -->
+
+
+
+    <!-- ================= SPECIAL OFFERS ================= -->
 
     <aside id="offers">
 
-        <h2>🎁 Exclusive Offers</h2>
+        <h2>
+            🎁 Exclusive Offers
+        </h2>
+
 
         <div class="food-container">
+
 
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>🍕 Buy 1 Get 1 Free</h3>
+                    <h3>
+                        🍕 Buy 1 Get 1 Free
+                    </h3>
+
 
                     <p>
                         Every Friday enjoy a Buy 1 Get 1 Free offer
@@ -523,11 +1029,16 @@
 
             </div>
 
+
+
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>🍔 20% OFF Burgers</h3>
+                    <h3>
+                        🍔 20% OFF Burgers
+                    </h3>
+
 
                     <p>
                         Flat 20% discount on all premium burgers.
@@ -538,11 +1049,16 @@
 
             </div>
 
+
+
             <div class="food-card">
 
                 <div class="food-content">
 
-                    <h3>🥤 Free Cold Drink</h3>
+                    <h3>
+                        🥤 Free Cold Drink
+                    </h3>
+
 
                     <p>
                         Get a complimentary soft drink
@@ -553,62 +1069,79 @@
 
             </div>
 
+
         </div>
 
     </aside>
 
+
 </main>
+
 
 <!-- ================= FOOTER ================= -->
 
-<footer id="contact"
-style="background:#000;
-color:white;
-padding:50px 20px;
-text-align:center;
-border-top:3px solid gold;">
+<footer id="contact">
 
-    <h2 style="color:#FFD700;">
+
+    <h2>
         🍽️ Foodie's Delight
     </h2>
+
 
     <p>
         Experience luxury dining with fresh ingredients,
         premium recipes and unforgettable flavors.
     </p>
 
+
     <br>
+
 
     <p>
         📍 Bengaluru, Karnataka, India
     </p>
 
+
     <p>
         📞 +91 98765 43210
     </p>
+
 
     <p>
         📧 foodiesdelight@email.com
     </p>
 
+
     <p>
         🌐 www.foodiesdelight.com
     </p>
 
+
     <br>
+
 
     <h3 style="color:#FFD700;">
         Opening Hours
     </h3>
 
-    <p>Monday - Friday : 10:00 AM – 11:00 PM</p>
-    <p>Saturday - Sunday : 9:00 AM – 12:00 Midnight</p>
+
+    <p>
+        Monday - Friday : 10:00 AM – 11:00 PM
+    </p>
+
+
+    <p>
+        Saturday - Sunday : 9:00 AM – 12:00 Midnight
+    </p>
+
 
     <br>
+
 
     <h3 style="color:#FFD700;">
         Follow Us
     </h3>
+
 
     <p>
         📘 Facebook |
@@ -617,14 +1150,19 @@ border-top:3px solid gold;">
         ▶️ YouTube
     </p>
 
+
     <hr style="border-color:#444;">
+
 
     <p>
         © 2026 Foodie's Delight.
         All Rights Reserved.
     </p>
 
+
 </footer>
 
+
 </body>
+
 </html>

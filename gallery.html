@@ -2,192 +2,873 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foodie's Delight | Gallery</title>
 
-    <link rel="icon" href="favicon.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-            font-family:Arial, Helvetica, sans-serif;
-        }
+<title>Foodie's Delight | Gallery</title>
 
-        body{
-            background:#fff8f0;
-        }
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
 
-        header{
-            background:#ff6b35;
-            color:white;
-            text-align:center;
-            padding:20px;
-        }
+<meta name="description"
+content="Explore the Foodie's Delight restaurant gallery, delicious food and dining experience.">
 
-        nav{
-            background:#222;
-            padding:15px;
-            text-align:center;
-        }
 
-        nav a{
-            color:white;
-            text-decoration:none;
-            margin:15px;
-            font-size:18px;
-            font-weight:bold;
-        }
+<style>
 
-        nav a:hover{
-            color:gold;
-        }
+/* =====================================================
+   GLOBAL
+===================================================== */
 
-        h2{
-            text-align:center;
-            margin:30px;
-            color:#ff6b35;
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-        .gallery{
-            width:90%;
-            margin:auto;
-            display:grid;
-            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-            gap:20px;
-            padding-bottom:40px;
-        }
+html{
+    scroll-behavior:smooth;
+}
 
-        .card{
-            background:white;
-            border-radius:15px;
-            overflow:hidden;
-            box-shadow:0 5px 15px rgba(0,0,0,.2);
-            transition:.4s;
-        }
+body{
+    background:#fff8f0;
+    color:#333;
+    font-family:Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+}
 
-        .card:hover{
-            transform:scale(1.05);
-        }
+img{
+    max-width:100%;
+    display:block;
+}
 
-        .card img{
-            width:100%;
-            height:250px;
-            object-fit:cover;
-        }
+a{
+    text-decoration:none;
+}
 
-        .card h3{
-            text-align:center;
-            padding:15px;
-            color:#333;
-        }
 
-        footer{
-            background:#222;
-            color:white;
-            text-align:center;
-            padding:20px;
-        }
-    </style>
+/* =====================================================
+   HEADER
+===================================================== */
+
+header{
+
+    background:
+    linear-gradient(
+        45deg,
+        #ff6b35,
+        #ff9800
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px 20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+
+}
+
+header h1{
+
+    font-size:40px;
+
+    margin-bottom:5px;
+
+}
+
+header p{
+
+    font-size:18px;
+
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+nav{
+
+    background:#222;
+
+    padding:15px 20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:8px 18px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+nav a{
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    padding:7px 5px;
+
+    transition:.3s;
+
+    white-space:nowrap;
+
+}
+
+nav a:hover{
+
+    color:#ff9800;
+
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.page-title{
+
+    text-align:center;
+
+    padding:35px 20px 25px;
+
+}
+
+.page-title h2{
+
+    color:#ff6b35;
+
+    font-size:35px;
+
+    margin-bottom:10px;
+
+}
+
+.page-title p{
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.gallery{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:0 auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3, 1fr);
+
+    gap:25px;
+
+    padding-bottom:60px;
+
+}
+
+
+/* =====================================================
+   GALLERY CARD
+===================================================== */
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.25);
+
+}
+
+
+/* =====================================================
+   GALLERY IMAGE
+===================================================== */
+
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+/* =====================================================
+   CARD TITLE
+===================================================== */
+
+.card h3{
+
+    text-align:center;
+
+    padding:18px 10px;
+
+    color:#333;
+
+    font-size:19px;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+}
+
+footer h3{
+
+    color:#ff9800;
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+footer p{
+
+    margin:7px;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:1000px){
+
+    header h1{
+
+        font-size:35px;
+
+    }
+
+    header p{
+
+        font-size:17px;
+
+    }
+
+    nav{
+
+        gap:6px 12px;
+
+    }
+
+    nav a{
+
+        font-size:16px;
+
+    }
+
+    .gallery{
+
+        width:92%;
+
+        grid-template-columns:
+        repeat(2, 1fr);
+
+        gap:20px;
+
+    }
+
+    .card img{
+
+        height:240px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+    /* HEADER */
+
+    header{
+
+        padding:20px 12px;
+
+    }
+
+    header h1{
+
+        font-size:30px;
+
+        line-height:1.3;
+
+    }
+
+    header p{
+
+        font-size:15px;
+
+        line-height:1.5;
+
+    }
+
+
+    /* NAVIGATION */
+
+    nav{
+
+        padding:12px 8px;
+
+        gap:5px 8px;
+
+        position:relative;
+
+    }
+
+    nav a{
+
+        font-size:14px;
+
+        padding:6px 5px;
+
+    }
+
+
+    /* TITLE */
+
+    .page-title{
+
+        padding:25px 15px 20px;
+
+    }
+
+    .page-title h2{
+
+        font-size:28px;
+
+        line-height:1.3;
+
+    }
+
+    .page-title p{
+
+        font-size:15px;
+
+        line-height:1.6;
+
+    }
+
+
+    /* GALLERY */
+
+    .gallery{
+
+        width:94%;
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+        padding-bottom:40px;
+
+    }
+
+
+    /* CARD */
+
+    .card{
+
+        border-radius:14px;
+
+    }
+
+
+    /* IMAGE */
+
+    .card img{
+
+        height:230px;
+
+    }
+
+
+    /* TITLE */
+
+    .card h3{
+
+        font-size:18px;
+
+        padding:15px 10px;
+
+    }
+
+
+    /* FOOTER */
+
+    footer{
+
+        padding:25px 15px;
+
+    }
+
+    footer h3{
+
+        font-size:22px;
+
+    }
+
+    footer p{
+
+        font-size:14px;
+
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media(max-width:380px){
+
+    header h1{
+
+        font-size:26px;
+
+    }
+
+    header p{
+
+        font-size:14px;
+
+    }
+
+    nav{
+
+        gap:4px 6px;
+
+    }
+
+    nav a{
+
+        font-size:13px;
+
+    }
+
+    .page-title h2{
+
+        font-size:25px;
+
+    }
+
+    .page-title p{
+
+        font-size:14px;
+
+    }
+
+    .gallery{
+
+        width:95%;
+
+    }
+
+    .card img{
+
+        height:200px;
+
+    }
+
+    .card h3{
+
+        font-size:16px;
+
+    }
+
+}
+
+</style>
 
 </head>
 
+
 <body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
 <header>
 
-<h1>🍽️ Foodie's Delight</h1>
+    <h1>
+        🍽️ Foodie's Delight
+    </h1>
 
-<p>Explore Our Beautiful Restaurant & Delicious Food</p>
+    <p>
+        Explore Our Beautiful Restaurant & Delicious Food
+    </p>
 
 </header>
 
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
 <nav>
 
-<a href="index.html">🏠 Home</a>
-<a href="menu.html">🍔 Menu</a>
-<a href="about.html">👨‍🍳 About</a>
-<a href="gallery.html">🖼️ Gallery</a>
+    <a href="index.html">
+        🏠 Home
+    </a>
+
+    <a href="menu.html">
+        🍔 Menu
+    </a>
+
+    <a href="menu.html#order">
+        🛒 Order Now
+    </a>
+
+    <a href="about.html">
+        👨‍🍳 About Us
+    </a>
+
+    <a href="gallery.html">
+        🖼️ Gallery
+    </a>
+
+    <a href="review.html">
+        💬 Reviews
+    </a>
+
+    <a href="contact.html">
+        📞 Contact
+    </a>
 
 </nav>
 
-<h2>📸 Our Restaurant Gallery</h2>
+
+<!-- =====================================================
+     PAGE TITLE
+===================================================== -->
+
+<section class="page-title">
+
+    <h2>
+        📸 Our Restaurant Gallery
+    </h2>
+
+    <p>
+        Take a look at our restaurant, delicious food and
+        beautiful dining experience.
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     GALLERY
+===================================================== -->
 
 <div class="gallery">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="">
-<h3>Elegant Dining Area</h3>
+
+    <!-- 1 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+            alt="Elegant Dining Area"
+            loading="lazy"
+        >
+
+        <h3>
+            Elegant Dining Area
+        </h3>
+
+    </div>
+
+
+    <!-- 2 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800"
+            alt="Modern Restaurant Interior"
+            loading="lazy"
+        >
+
+        <h3>
+            Modern Restaurant Interior
+        </h3>
+
+    </div>
+
+
+    <!-- 3 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+            alt="Delicious Food Platter"
+            loading="lazy"
+        >
+
+        <h3>
+            Delicious Food Platter
+        </h3>
+
+    </div>
+
+
+    <!-- 4 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
+            alt="Fresh Cheese Pizza"
+            loading="lazy"
+        >
+
+        <h3>
+            Fresh Cheese Pizza
+        </h3>
+
+    </div>
+
+
+    <!-- 5 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+            alt="Special Burger"
+            loading="lazy"
+        >
+
+        <h3>
+            Special Burger
+        </h3>
+
+    </div>
+
+
+    <!-- 6 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800"
+            alt="Professional Chef"
+            loading="lazy"
+        >
+
+        <h3>
+            Professional Chef
+        </h3>
+
+    </div>
+
+
+    <!-- 7 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+            alt="Luxury Restaurant"
+            loading="lazy"
+        >
+
+        <h3>
+            Luxury Restaurant
+        </h3>
+
+    </div>
+
+
+    <!-- 8 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800"
+            alt="Cozy Family Seating"
+            loading="lazy"
+        >
+
+        <h3>
+            Cozy Family Seating
+        </h3>
+
+    </div>
+
+
+    <!-- 9 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800"
+            alt="Healthy Fresh Salad"
+            loading="lazy"
+        >
+
+        <h3>
+            Healthy Fresh Salad
+        </h3>
+
+    </div>
+
+
+    <!-- 10 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800"
+            alt="Today's Special Combo"
+            loading="lazy"
+        >
+
+        <h3>
+            Today's Special Combo
+        </h3>
+
+    </div>
+
+
+    <!-- 11 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800"
+            alt="Sweet Desserts"
+            loading="lazy"
+        >
+
+        <h3>
+            Sweet Desserts
+        </h3>
+
+    </div>
+
+
+    <!-- 12 -->
+
+    <div class="card">
+
+        <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+            alt="Refreshing Coffee"
+            loading="lazy"
+        >
+
+        <h3>
+            Refreshing Coffee
+        </h3>
+
+    </div>
+
+
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800" alt="">
-<h3>Modern Restaurant Interior</h3>
-</div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800" alt="">
-<h3>Delicious Food Platter</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="">
-<h3>Fresh Cheese Pizza</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="">
-<h3>Special Burger</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" alt="">
-<h3>Professional Chef</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="">
-<h3>Luxury Restaurant</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800" alt="">
-<h3>Cozy Family Seating</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800" alt="">
-<h3>Healthy Fresh Salad</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800" alt="">
-<h3>Today's Special Combo</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800" alt="">
-<h3>Sweet Desserts</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800" alt="">
-<h3>Refreshing Coffee</h3>
-</div>
-
-</div>
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
 <footer>
 
-<h3>🍽️ Foodie's Delight</h3>
+    <h3>
+        🍽️ Foodie's Delight
+    </h3>
 
-<p>Every Meal is a Celebration!</p>
+    <p>
+        Every Meal is a Celebration!
+    </p>
 
-<p>© 2026 Foodie's Delight. All Rights Reserved.</p>
+    <p>
+        © 2026 Foodie's Delight. All Rights Reserved.
+    </p>
 
 </footer>
 
+
 </body>
+
 </html>
